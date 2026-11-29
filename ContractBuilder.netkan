@@ -1,0 +1,22 @@
+spec_version: v1.4
+identifier: ContractBuilder
+$kref: '#/ckan/github/Poodmund/ContractBuilder'
+$vref: '#/ckan/ksp-avc'
+name: Contract Builder
+abstract: >-
+  Adds a Contract Builder to the main menu: a node-based editor, built on the Making History Mission Builder's environment and tooling, for designing Contract Configurator contracts and exporting them straight into the game.
+author:
+  - Poodmund
+license: MIT
+resources:
+  homepage: https://github.com/Poodmund/ContractBuilder
+install:
+  - find: ContractBuilder
+    install_to: GameData
+    comment: This is the main install for Contract Builder
+depends:
+  - name: ContractConfigurator
+  - name: Harmony2
+tags:
+  - config
+  - career
