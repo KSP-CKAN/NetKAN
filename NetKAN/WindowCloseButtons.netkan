@@ -1,0 +1,15 @@
+identifier: WindowCloseButtons
+name: Window Close Buttons
+abstract: A close button in the stock toolbar app windows and Kerbalism's vessel monitor
+author: Geny
+$kref: '#/ckan/github/genyk1p/WindowCloseButtons'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - convenience
+depends:
+  - name: Harmony2
+    min_version: 2.2.1.0
+supports:
+  - name: Kerbalism
