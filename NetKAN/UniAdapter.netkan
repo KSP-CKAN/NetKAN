@@ -1,0 +1,14 @@
+identifier: UniAdapter
+name: Universal Adapter
+abstract: One structural adapter shaped in the editor (diameters, length, strength); mass and cost follow the shape, the material the tech tree
+author: Geny
+$kref: '#/ckan/github/genyk1p/UniAdapter'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - parts
+supports:
+  - name: CommunityTechTree
+depends:
+  - name: ModuleManager
