@@ -17,6 +17,7 @@ install:
 depends:
   - name: ContractConfigurator
   - name: Harmony2
+  - name: MakingHistory-DLC
 tags:
   - config
   - career
