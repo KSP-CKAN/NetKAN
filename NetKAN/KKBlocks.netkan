@@ -38,9 +38,8 @@ ksp_version_min: 1.12.0
 ksp_version_max: 1.12.5
 license: MIT
 tags:
-  - parts
-  - graphics
+  - buildings
   - config
 depends:
   - name: KerbalKonstructs
-    min_version: 1.12.3
+    min_version: v1.12.3.0
