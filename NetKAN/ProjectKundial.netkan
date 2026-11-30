@@ -1,4 +1,4 @@
-identifier: ProjectSundial
+identifier: ProjectKundial
 name: Project Kundial
 $kref: '#/ckan/spacedock/4876'
 tags:
@@ -6,4 +6,7 @@ tags:
   - plugin
   - combat
   - graphics
+install:
+  - find: ProjectSundial
+    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
