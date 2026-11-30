@@ -1,5 +1,6 @@
 identifier: PasiphaeLaunchSystems
 $kref: '#/ckan/github/Adiri-KSP/Pasiphae-Launch-Systems'
+license: CC-BY-NC-SA
 ---
 identifier: PasiphaeLaunchSystems
 $kref: '#/ckan/spacedock/4887'
@@ -10,3 +11,11 @@ depends:
   - name: ModuleManager
   - name: B9PartSwitch
   - name: Waterfall
+  - name: AvalanchePlumes
+    min_version: v1.0.6.1
+  - name: CommunityResourcePack
+recommends:
+  - name: Resurfaced
+  - name: Deferred
+  - name: KerbalJointReinforcementContinued
+  - name: CryoTanks
