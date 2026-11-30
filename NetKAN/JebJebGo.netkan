@@ -1,0 +1,10 @@
+identifier: JebJebGo
+$kref: '#/ckan/spacedock/4881'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - convenience
+  - editor
+depends:
+  - name: Harmony2
+x_via: Automated SpaceDock CKAN submission
