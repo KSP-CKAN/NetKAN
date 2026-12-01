@@ -19,7 +19,7 @@ description: >-
   machine. Do not keep a second copy of the patch, or of KRPC.Bridge.Tower.dll,
   in GameData/KRPC.Bridge: a copy left there by KRPC.Bridge 2.0.0 makes every
   part twice, and the duplicate kRPC service takes the whole server down.
-$kref: '#/ckan/github/romsti/krpc_bridge/version_from_asset/^TowerCatch'
+$kref: '#/ckan/github/romsti/krpc_bridge/version_from_asset/^TowerCatch-(?<version>[0-9]+\.[0-9]+\.[0-9]+)\.zip$'
 $vref: '#/ckan/ksp-avc'
 tags:
   - parts

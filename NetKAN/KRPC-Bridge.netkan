@@ -15,7 +15,7 @@ description: >-
   assembly and degrades independently: a mod you do not have simply reports
   available = false. Built against kRPC 0.7.0. The booster catch tower is the
   separate, optional TowerCatch package.
-$kref: '#/ckan/github/romsti/krpc_bridge/version_from_asset/^KRPC\.Bridge'
+$kref: '#/ckan/github/romsti/krpc_bridge/version_from_asset/^KRPC\.Bridge-(?<version>[0-9]+\.[0-9]+\.[0-9]+)\.zip$'
 $vref: '#/ckan/ksp-avc'
 tags:
   - plugin
