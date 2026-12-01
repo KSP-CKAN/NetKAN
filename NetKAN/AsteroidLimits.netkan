@@ -1,8 +1,11 @@
-identifier: AsteroidLimiter
+identifier: AsteroidLimits
 $kref: '#/ckan/spacedock/4763'
 tags:
   - config
   - plugin
+depends:
+  - name: Harmony2
+  - name: ModuleManager
 install:
   - find: 000_AsteroidLimits
     install_to: GameData
