@@ -1,0 +1,10 @@
+identifier: FBGTetherAndServo
+$kref: '#/ckan/spacedock/4764'
+tags:
+  - parts
+depends:
+  - name: BreakingGround-DLC
+install:
+  - find: FBG_Tether_And_Servo
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
