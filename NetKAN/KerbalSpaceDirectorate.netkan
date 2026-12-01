@@ -7,7 +7,7 @@ author: Blackbox Entertainment
 $kref: '#/ckan/github/blackbox-entertainment/Kerbal-Space-Directorate'
 $vref: '#/ckan/ksp-avc'
 x_netkan_override:
-  - version: <1.0
+  - version: <v1.0
     override:
       release_status: testing
 tags:
