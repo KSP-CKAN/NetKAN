@@ -1,0 +1,9 @@
+identifier: VaporCones
+$kref: '#/ckan/spacedock/4766'
+x_netkan_epoch: 1
+tags:
+  - plugin
+  - graphics
+suggests:
+  - name: RocketSoundEnhancement
+x_via: Automated SpaceDock CKAN submission
