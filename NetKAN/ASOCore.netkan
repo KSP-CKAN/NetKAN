@@ -1,0 +1,19 @@
+identifier: ASOCore
+$kref: '#/ckan/github/AndrewKerbal/ASO/asset_match/^ASO-Core-.*\.zip$'
+license: CC-BY-NC-SA-4.0
+---
+identifier: ASOCore
+name: ASO Core
+abstract: Shared assets and global patches for the ASO star system packs
+$kref: '#/ckan/spacedock/4417'
+license: CC-BY-NC-SA-4.0
+tags:
+  - config
+  - library
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: Core
+    install_to: GameData/ASO
+x_via: Automated SpaceDock CKAN submission
