@@ -1,4 +1,3 @@
-spec_version: v1.18
 identifier: TowerCatch
 name: TowerCatch
 abstract: >-
@@ -20,14 +19,8 @@ description: >-
   machine. Do not keep a second copy of the patch, or of KRPC.Bridge.Tower.dll,
   in GameData/KRPC.Bridge: a copy left there by KRPC.Bridge 2.0.0 makes every
   part twice, and the duplicate kRPC service takes the whole server down.
-author: romsti
-license: MIT
 $kref: '#/ckan/github/romsti/krpc_bridge/version_from_asset/^TowerCatch-(?<version>[0-9]+\.[0-9]+\.[0-9]+)\.zip$'
 $vref: '#/ckan/ksp-avc'
-resources:
-  homepage: https://romsti.github.io/krpc_bridge/
-  repository: https://github.com/romsti/krpc_bridge
-  bugtracker: https://github.com/romsti/krpc_bridge/issues
 tags:
   - parts
   - config
@@ -42,6 +35,3 @@ depends:
   - name: HullcamVDSContinued
   - name: MakingHistory-DLC
   - name: BreakingGround-DLC
-install:
-  - find: TowerCatch
-    install_to: GameData
