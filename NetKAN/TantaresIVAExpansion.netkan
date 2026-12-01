@@ -1,10 +1,7 @@
-spec_version: v1.4
 identifier: TantaresIVAExpansion
 name: Tantares IVA Expansion
 $kref: '#/ckan/github/Rjoande/TantaresIVAExpansion'
 $vref: '#/ckan/ksp-avc'
-x_netkan_github:
-  prereleases: false
 license:
   - MIT
   - CC-BY-NC-SA-3.0
