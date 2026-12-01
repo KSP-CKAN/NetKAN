@@ -2,10 +2,7 @@ identifier: ContractBuilder
 $kref: '#/ckan/github/Poodmund/ContractBuilder'
 $vref: '#/ckan/ksp-avc'
 name: Contract Builder
-abstract: >-
-  A node-based, visual editor for designing Contract Configurator contracts.
-resources:
-  homepage: https://github.com/Poodmund/ContractBuilder
+abstract: A node-based, visual editor for designing Contract Configurator contracts
 depends:
   - name: ModuleManager
   - name: ContractConfigurator
