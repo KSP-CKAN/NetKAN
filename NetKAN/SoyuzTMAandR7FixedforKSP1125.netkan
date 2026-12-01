@@ -7,12 +7,16 @@ tags:
   - parts
 depends:
   - name: ModuleManager
+  - name: ASETProps
+  - name: RasterPropMonitor-Core
 install:
-  - find: ''
+  - find: DECQ_R7
     install_to: GameData
-    filter_regexp: \.craft$
-  - file: VAB\PROGRESS.craft
-    install_to: Ships/VAB
-  - file: VAB\SOYUZ.craft
-    install_to: Ships/VAB
+  - find: SOYUZ_SPACECRAFT
+    install_to: GameData
+  - find: SSTU
+    install_to: GameData
+  - find: VAB
+    install_to: Ships
+    include_only_regexp: \.craft$
 x_via: Automated SpaceDock CKAN submission
