@@ -1,23 +1,17 @@
-spec_version: v1.4
 identifier: ContractBuilder
 $kref: '#/ckan/github/Poodmund/ContractBuilder'
 $vref: '#/ckan/ksp-avc'
 name: Contract Builder
 abstract: >-
   A node-based, visual editor for designing Contract Configurator contracts.
-author:
-  - Poodmund
-license: MIT
 resources:
   homepage: https://github.com/Poodmund/ContractBuilder
-install:
-  - find: ContractBuilder
-    install_to: GameData
-    comment: This is the main install for Contract Builder
 depends:
+  - name: ModuleManager
   - name: ContractConfigurator
   - name: Harmony2
   - name: MakingHistory-DLC
 tags:
+  - plugin
   - config
   - career
