@@ -6,12 +6,9 @@
     "author": "Blackbox Entertainment",
     "$kref": "#/ckan/github/blackbox-entertainment/Kerbal-Space-Directorate",
     "$vref": "#/ckan/ksp-avc",
-    "license": "MIT",
     "release_status": "testing",
     "resources": {
-        "homepage": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate",
-        "bugtracker": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate/issues",
-        "repository": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate"
+        "homepage": "https://github.com/blackbox-entertainment/Kerbal-Space-Directorate"
     },
     "tags": [ "plugin", "career", "crewed", "config" ],
     "depends": [
