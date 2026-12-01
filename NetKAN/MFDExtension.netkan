@@ -1,7 +1,21 @@
 spec_version: v1.4
 identifier: MFDExtension
-$kref: '#/ckan/netkan/https://raw.githubusercontent.com/Rjoande/MFD-Extension/main/MFDExtension.netkan'
-install:
-  - find: MFDExtension
-    install_to: GameData
-    filter: Extras
+name: MFD Extension
+abstract: >-
+  Additive pages for the MAS BasicMFD: a shared bay for other avionics mods,
+  plus crew alerting, electrical and thermal pages
+$kref: '#/ckan/github/Rjoande/MFD-Extension'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+license: MIT
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/231711-112x-mfd-extension-a-shared-module-bay-for-mas-screens/
+tags:
+  - plugin
+  - information
+depends:
+  - name: ModuleManager
+  - name: AvionicsSystems
+# suggests live in GameData/MFDExtension/MFDExtension.ckan (internal .ckan,
+# read from each release zip): keep them out of here, a field set in this
+# file would win over the internal one.
