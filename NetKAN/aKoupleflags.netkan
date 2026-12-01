@@ -1,3 +1,8 @@
 identifier: aKoupleflags
 $kref: '#/ckan/spacedock/4822'
+tags:
+  - flags
+install:
+  - find: Flags
+    install_to: GameData/aKoupleflags
 x_via: Automated SpaceDock CKAN submission
