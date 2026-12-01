@@ -13,6 +13,9 @@ tags:
   - career
 ksp_version_min: 1.12.0
 ksp_version_max: 1.12.5
+replaced_by:
+  name: EnhancedAstronautComplex
+  min_version: v1.7.0
 install:
   - find: EAC
     install_to: GameData
