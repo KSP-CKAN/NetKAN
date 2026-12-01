@@ -1,0 +1,9 @@
+identifier: StretchScale
+$kref: '#/ckan/spacedock/4718'
+tags:
+  - config
+  - plugin
+  - editor
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
