@@ -7,9 +7,10 @@ tags:
   - graphics
   - plugin
   - config
+depends:
+  - name: ModuleManager
 supports:
   - name: EnvironmentalVisualEnhancements
-  - name: ModuleManager
 resources:
   homepage: https://forum.kerbalspaceprogram.com/topic/231944-realistic-volumetric-aurorae-rva-visual-mod/
   spacedock: https://spacedock.info/mod/4689/Realistic%20Volumetric%20Aurorae
@@ -27,9 +28,10 @@ tags:
   - graphics
   - plugin
   - config
+depends:
+  - name: ModuleManager
 supports:
   - name: EnvironmentalVisualEnhancements
-  - name: ModuleManager
 resources:
   homepage: https://forum.kerbalspaceprogram.com/topic/231944-realistic-volumetric-aurorae-rva-visual-mod/
   spacedock: https://spacedock.info/mod/4689/Realistic%20Volumetric%20Aurorae
