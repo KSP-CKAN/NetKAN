@@ -1,0 +1,25 @@
+spec_version: v1.4
+identifier: ContractConfigurator-StationDecommission
+name: 'Contract Pack: Station Decommission'
+abstract: Add-on for Contract Pack Bases and Stations. Evacuate and deorbit space stations that have been in orbit for more than a Kerbin year.
+author: Rjoande
+$kref: '#/ckan/github/Rjoande/ContractPack-StationDecommission'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+x_netkan_github:
+  prereleases: false
+license: MIT
+resources:
+  repository: https://github.com/Rjoande/ContractPack-StationDecommission
+tags:
+  - config
+  - career
+  - crewed
+depends:
+  - name: ModuleManager
+  - name: ContractConfigurator
+    min_version: '1.30'
+  - name: ContractConfigurator-KerbinSpaceStation
+install:
+  - find: StationDecommission
+    install_to: GameData/ContractPacks
