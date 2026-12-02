@@ -1,0 +1,10 @@
+identifier: ClearAlarmNames
+name: Clear Alarm Names
+abstract: The stock alarm clock names its alarms by vessel and event and writes the details into the notes
+author: Geny
+$kref: '#/ckan/github/genyk1p/ClearAlarmNames'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - convenience
