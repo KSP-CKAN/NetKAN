@@ -1,0 +1,13 @@
+identifier: WiderPAW
+name: Wider PAW
+abstract: Wider part action windows; long one-line captions shrink to fit instead of being cut off
+author: Geny
+$kref: '#/ckan/github/genyk1p/WiderPAW'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - convenience
+depends:
+  - name: Harmony2
+    min_version: 2.2.1.0
