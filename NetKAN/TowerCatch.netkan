@@ -28,10 +28,25 @@ tags:
 depends:
   - name: ModuleManager
   - name: kRPC
-    min_version: v0.7.0
+    min_version: v0.8.0
   - name: KRPC-Bridge
-    min_version: 2.1.0
+    min_version: 3.0.0
   - name: ModularLaunchPads
   - name: HullcamVDSContinued
   - name: MakingHistory-DLC
   - name: BreakingGround-DLC
+x_netkan_override:
+  - version: 1.1.0
+    override:
+      depends:
+        - name: ModuleManager
+        - name: kRPC
+          min_version: v0.7.0
+          max_version: v0.7.99
+        - name: KRPC-Bridge
+          min_version: 2.1.0
+          max_version: 2.1.0
+        - name: ModularLaunchPads
+        - name: HullcamVDSContinued
+        - name: MakingHistory-DLC
+        - name: BreakingGround-DLC
