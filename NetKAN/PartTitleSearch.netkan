@@ -1,0 +1,16 @@
+identifier: PartTitleSearch
+name: Part Title Search
+abstract: VAB/SPH part search by part titles only, in English and Russian at once
+author: Geny
+$kref: '#/ckan/github/genyk1p/PartTitleSearch'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232266-112x-part-title-search-011-vabsph-part-search-by-part-titles-only-in-english-and-russian-at-once/
+tags:
+  - plugin
+  - convenience
+  - editor
+depends:
+  - name: Harmony2
+    min_version: 2.2.1.0
