@@ -1,0 +1,19 @@
+spec_version: v1.4
+identifier: JNSQ-Reborn-StockNames
+abstract: >-
+  Gives JNSQ-Reborn's bodies their stock internal names back (Kerbin instead of
+  JNSQKerbin). Only useful with JNSQ-Reborn, which is not on CKAN and has to be
+  installed by hand.
+author: Rjoande
+$kref: '#/ckan/github/Rjoande/JNSQ-Reborn-StockNames'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+x_netkan_github:
+  prereleases: false
+license: MIT
+resources:
+  homepage: https://github.com/Rjoande/JNSQ-Reborn-StockNames
+tags:
+  - config
+depends:
+  - name: ModuleManager
