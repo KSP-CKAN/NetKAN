@@ -1,0 +1,20 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "SimplePlanetEditor",
+    "name": "Simple Planet Editor",
+    "abstract": "Create and edit planets, moons, orbits, rings, atmospheres and science in-game, and paint terrain with a brush. Saves Kopernicus configs.",
+    "author": "meduciilia",
+    "$kref": "#/ckan/github/meduciilia/SimplePlanetEditor/asset_match/SimplePlanetEditor-.*\\.zip",
+    "$vref": "#/ckan/ksp-avc",
+    "license": "MIT",
+    "release_status": "testing",
+    "tags": [ "plugin", "config" ],
+    "depends": [
+        { "name": "Kopernicus" },
+        { "name": "ModuleManager" },
+        { "name": "Harmony2" }
+    ],
+    "install": [
+        { "find": "SimplePlanetEditor", "install_to": "GameData" }
+    ]
+}
