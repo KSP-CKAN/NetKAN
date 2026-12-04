@@ -1,0 +1,22 @@
+identifier: SoyuzTMAandR7FixedforKSP1125
+$kref: '#/ckan/spacedock/4846'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - crewed
+  - first-person
+  - parts
+depends:
+  - name: ModuleManager
+  - name: ASETProps
+  - name: RasterPropMonitor-Core
+install:
+  - find: DECQ_R7
+    install_to: GameData
+  - find: SOYUZ_SPACECRAFT
+    install_to: GameData
+  - find: SSTU
+    install_to: GameData
+  - find: VAB
+    install_to: Ships
+    include_only_regexp: \.craft$
+x_via: Automated SpaceDock CKAN submission
