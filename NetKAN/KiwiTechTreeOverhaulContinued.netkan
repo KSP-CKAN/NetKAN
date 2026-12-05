@@ -1,14 +1,39 @@
 identifier: KiwiTechTreeOverhaulContinued
 $kref: '#/ckan/spacedock/4927'
 $vref: '#/ckan/ksp-avc'
+author:
+  - BTWinfo
+  - hemeac
 tags:
+  - config
   - parts
   - plugin
   - tech-tree
+  - career
+provides:
+  - KiwiTechTree
 depends:
   - name: ModuleManager
+  - name: CommunityTechTree
   - name: CustomBarnKit
   - name: B9PartSwitch
+recommends:
+  - name: CommunityResourcePack
+  - name: BetterSRBs
+  - name: RationalResources
+  - name: NearFutureSolar
+suggests:
+  - name: Kerbalism
+  - name: EngineIgnitorReignited
+  - name: KerbalConstructionTime
+  - name: StageRecovery
+conflicts:
+  - name: KiwiTechTree
+  - name: TweakScale
+  - name: RealisticPowerDraw
+  - name: NearFutureSpacecraft-OrbitalLFOEngines
+  - name: NearFuturePropulsion-XenonHETs
+  - name: CryoEngines-LFO
 install:
   - find: KiwiTechTree
     install_to: GameData
