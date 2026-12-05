@@ -1,0 +1,8 @@
+identifier: RealCam
+$kref: '#/ckan/spacedock/4928'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
