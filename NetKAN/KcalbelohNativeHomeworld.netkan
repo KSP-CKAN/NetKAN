@@ -1,0 +1,13 @@
+identifier: KcalbelohNativeHomeworld
+$kref: '#/ckan/github/OverThereNotHere/KcalbelohNativeHomeworld'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: KcalbelohNativeHomeworld
+$kref: '#/ckan/spacedock/4898'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+x_via: Automated SpaceDock CKAN submission
