@@ -1,0 +1,27 @@
+spec_version: v1.18
+identifier: MissionController2
+name: Mission Controller 3
+abstract: Custom in-game contracts, agency bidding, SpaceX/parachute stage recovery, and career economy for KSP.
+author: Malkuth74
+$kref: '#/ckan/github/malkuth1974/MissionController2'
+$vref: '#/ckan/ksp-avc/MissionController.*\.version'
+license: GPL-3.0
+tags:
+  - plugin
+  - career
+depends:
+  - name: Harmony2
+  - name: ClickThroughBlocker
+  - name: ToolbarController
+  - name: SpaceTuxLibrary
+  - name: ModuleManager
+suggests:
+  - name: KerbalAlarmClock
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/index.php?/topic/40183-*
+  repository: https://github.com/malkuth1974/MissionController2
+  bugtracker: https://github.com/malkuth1974/MissionController2/issues
+install:
+  - find: Missioncontroller
+    install_to: GameData
+
