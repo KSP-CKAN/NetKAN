@@ -1,0 +1,15 @@
+identifier: KiwiTechTreeOverhaulContinued
+$kref: '#/ckan/spacedock/4927'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+  - plugin
+  - tech-tree
+depends:
+  - name: ModuleManager
+  - name: CustomBarnKit
+  - name: B9PartSwitch
+install:
+  - find: KiwiTechTree
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
