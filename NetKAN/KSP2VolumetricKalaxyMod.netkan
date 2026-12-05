@@ -3,9 +3,19 @@ $kref: '#/ckan/spacedock/4895'
 tags:
   - config
   - planet-pack
+  - graphics
 depends:
   - name: ModuleManager
   - name: Kopernicus
+  - name: GalacticDisk
+    min_version: '2.1.0'
+  - name: StellarEffects
+suggests:
+  - name: Scatterer
+  - name: Scatterer-sunflare
+  - name: PWSunflare
+  - name: PromisedWorldsDebdeb
+  - name: PromisedWorldsTuun
 install:
   - find: KSP2-VolumetricKalaxy
     install_to: GameData
