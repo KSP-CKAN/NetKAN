@@ -1,0 +1,27 @@
+identifier: Northstar
+$kref: '#/ckan/github/KerbalMissile/Northstar'
+license: restricted
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: Northstar
+$kref: '#/ckan/spacedock/4873'
+license: restricted
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: StellarEffects
+    min_version: v1.4.0
+  - name: VertexColorMapEmissive
+  - name: VertexHeightOblateAdvanced
+  - name: Singularity
+  - name: AtmosphereUtilities
+suggests:
+  - name: Scatterer
+  - name: Firefly
+  - name: ParallaxContinued
+  - name: KSP3DRings
+x_via: Automated SpaceDock CKAN submission
