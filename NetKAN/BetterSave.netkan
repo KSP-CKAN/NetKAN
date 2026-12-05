@@ -1,0 +1,9 @@
+identifier: BetterSave
+$kref: '#/ckan/spacedock/4923'
+tags:
+  - plugin
+  - convenience
+  - editor
+depends:
+  - name: Harmony2
+x_via: Automated SpaceDock CKAN submission
