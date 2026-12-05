@@ -1,24 +1,12 @@
-{
-  "spec_version": "v1.18",
-  "identifier": "FLTCOM",
-  "$kref": "#/ckan/github/ItsFluff213/FLTCOM/asset_match/^FLTCOM-[0-9.]+[.]zip$",
-  "$vref": "#/ckan/ksp-avc",
-  "x_netkan_version_edit": "^v?(?<version>.+)$",
-  "license": "GPL-3.0",
-  "tags": [
-    "plugin",
-    "information",
-    "control"
-  ],
-  "resources": {
-    "homepage": "https://itsfluff213.github.io/FLTCOM/",
-    "repository": "https://github.com/ItsFluff213/FLTCOM",
-    "bugtracker": "https://github.com/ItsFluff213/FLTCOM/issues"
-  },
-  "install": [
-    {
-      "find": "FLTCOM",
-      "install_to": "GameData"
-    }
-  ]
-}
+identifier: FLTCOM
+$kref: '#/ckan/github/ItsFluff213/FLTCOM/asset_match/^FLTCOM-[0-9.]+[.]zip$'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - plugin
+  - information
+  - control
+resources:
+  homepage: https://itsfluff213.github.io/FLTCOM/
+conflicts:
+  - name: RealSolarSystem
