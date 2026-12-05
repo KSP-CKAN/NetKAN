@@ -1,5 +1,6 @@
 identifier: UniversalIVAEditor
 $kref: '#/ckan/github/jongshh/Universal-IVA-Editor'
+$vref: '#/ckan/ksp-avc'
 ---
 identifier: UniversalIVAEditor
 $kref: '#/ckan/spacedock/4869'
@@ -10,4 +11,9 @@ tags:
   - plugin
 depends:
   - name: ModuleManager
+  - name: Harmony2
+suggests:
+  - name: FreeIva
+  - name: Reviva
+  - name: RasterPropMonitor
 x_via: Automated SpaceDock CKAN submission
