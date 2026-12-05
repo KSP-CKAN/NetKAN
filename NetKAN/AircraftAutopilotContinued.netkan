@@ -4,8 +4,10 @@ x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: AircraftAutopilotContinued
 $kref: '#/ckan/spacedock/4896'
+x_netkan_version_edit: ^v?(?<version>.+)$
 tags:
   - plugin
+  - control
 install:
   - find: AircraftAutopilotContinued
     install_to: GameData
