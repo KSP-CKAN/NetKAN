@@ -1,0 +1,12 @@
+identifier: FLTCOM
+$kref: '#/ckan/github/ItsFluff213/FLTCOM/asset_match/^FLTCOM-[0-9.]+[.]zip$'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - plugin
+  - information
+  - control
+resources:
+  homepage: https://itsfluff213.github.io/FLTCOM/
+conflicts:
+  - name: RealSolarSystem
