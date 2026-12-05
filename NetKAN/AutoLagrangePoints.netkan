@@ -1,0 +1,13 @@
+identifier: AutoLagrangePoints
+$kref: '#/ckan/spacedock/4922'
+tags:
+  - plugin
+install:
+  - find: AutoLagrangePoints
+    install_to: GameData
+    filter:
+      - __MACOSX
+      - .DS_Store
+      - .git
+      - .gitignore
+x_via: Automated SpaceDock CKAN submission
