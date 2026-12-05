@@ -9,7 +9,10 @@ tags:
   - graphics
   - parts
   - plugin
+  - sound
 depends:
   - name: ModuleManager
   - name: Waterfall
+  - name: RocketSoundEnhancement
+  - name: RocketSoundEnhancement-Config-Default
 x_via: Automated SpaceDock CKAN submission
