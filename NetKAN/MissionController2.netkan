@@ -1,6 +1,8 @@
 identifier: MissionController2
 name: Mission Controller 3
-abstract: Custom in-game contracts, agency bidding, SpaceX/parachute stage recovery, and career economy for KSP.
+abstract: >-
+  Custom in-game contracts, agency bidding, SpaceX/parachute stage recovery,
+  and career economy for KSP
 author: Malkuth74
 $kref: '#/ckan/github/malkuth1974/MissionController2'
 $vref: '#/ckan/ksp-avc/MissionController.*\.version'
