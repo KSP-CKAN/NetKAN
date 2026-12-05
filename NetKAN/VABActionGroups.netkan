@@ -5,4 +5,9 @@ identifier: VABActionGroups
 $kref: '#/ckan/spacedock/4908'
 tags:
   - plugin
+  - editor
+  - convenience
+suggests:
+  - name: SpaceXLegs
+  - name: NearFutureSolar
 x_via: Automated SpaceDock CKAN submission
