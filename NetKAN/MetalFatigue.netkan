@@ -1,11 +1,8 @@
-identifier: MetalFatigueRealisticStructuralTurbineWear
+identifier: MetalFatigue
 $kref: '#/ckan/spacedock/4921'
 tags:
   - config
   - plugin
 depends:
   - name: ModuleManager
-install:
-  - find: MetalFatigue
-    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
