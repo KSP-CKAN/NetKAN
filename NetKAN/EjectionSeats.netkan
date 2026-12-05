@@ -1,17 +1,15 @@
-identifier: Ejectionseats
+identifier: EjectionSeats
 $kref: '#/ckan/github/smirkcat1/KSP-EjectionSeats'
 x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 ---
-identifier: Ejectionseats
+identifier: EjectionSeats
 $kref: '#/ckan/spacedock/4877'
+x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 tags:
-  - parts
   - plugin
+  - crewed
 depends:
   - name: ModuleManager
-install:
-  - find: EjectionSeats
-    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
