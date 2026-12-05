@@ -1,0 +1,6 @@
+identifier: PayToPlayContiuned
+$kref: '#/ckan/spacedock/4924'
+install:
+  - find: ''
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
