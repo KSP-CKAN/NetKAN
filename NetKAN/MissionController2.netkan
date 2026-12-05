@@ -5,6 +5,7 @@ abstract: >-
   and career economy for KSP
 author: Malkuth74
 $kref: '#/ckan/github/malkuth1974/MissionController2'
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
 $vref: '#/ckan/ksp-avc/MissionController.*\.version'
 license: GPL-3.0
 resources:
