@@ -5,6 +5,7 @@ abstract: >-
   features to them. Most of the features ideas comes from Nothke.
 author: Sarbian
 $kref: '#/ckan/github/sarbian/SmokeScreen'
+x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 license: BSD-2-clause
 resources:

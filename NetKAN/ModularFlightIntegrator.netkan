@@ -1,8 +1,10 @@
 identifier: ModularFlightIntegrator
 name: ModularFlightIntegrator
-abstract: This is an amazing addon that will Modularly Integrate your Flight Models.
+abstract: >-
+  This is an amazing addon that will Modularly Integrate your Flight Models.
 author: Sarbian
 $kref: '#/ckan/github/sarbian/ModularFlightIntegrator'
+x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 license: MIT
 resources:
