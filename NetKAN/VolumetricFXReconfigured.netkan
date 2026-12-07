@@ -1,0 +1,10 @@
+identifier: VolumetricFXReconfigured
+$kref: '#/ckan/github/waxedlightlyweatheredcutcopperstair001/VFX-Reconfigured'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: VolumetricFXReconfigured
+$kref: '#/ckan/spacedock/4933'
+tags:
+  - config
+  - plugin
+x_via: Automated SpaceDock CKAN submission
