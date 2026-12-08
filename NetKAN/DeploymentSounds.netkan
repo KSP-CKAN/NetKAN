@@ -1,0 +1,9 @@
+identifier: DeploymentSounds
+$kref: '#/ckan/spacedock/4944'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
