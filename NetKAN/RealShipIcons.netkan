@@ -1,7 +1,13 @@
 identifier: RealShipIcons
 $kref: '#/ckan/spacedock/4905'
 $vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^[vV]?\.?(?<version>.+)$
 tags:
-  - config
   - plugin
+  - graphics
+  - information
+install:
+  - find: RealShipIcons
+    install_to: GameData
+    filter: PluginData
 x_via: Automated SpaceDock CKAN submission
