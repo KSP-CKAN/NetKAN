@@ -1,9 +1,23 @@
 identifier: DeploymentSounds
 $kref: '#/ckan/spacedock/4944'
 $vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license:
+  - MIT
+  - CC-BY-SA-4.0
 tags:
   - config
   - plugin
+  - sound
 depends:
   - name: ModuleManager
+resources:
+  homepage: https://github.com/unizu4lx/DeploymentSounds
+  repository: https://github.com/unizu4lx/DeploymentSounds
+  bugtracker: https://github.com/unizu4lx/DeploymentSounds/issues
 x_via: Automated SpaceDock CKAN submission
+---
+identifier: DeploymentSounds
+$kref: '#/ckan/github/unizu4lx/DeploymentSounds'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
