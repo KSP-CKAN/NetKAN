@@ -1,4 +1,7 @@
 identifier: Northstar
+author:
+  - KerbalMissile
+  - BugerFish
 $kref: '#/ckan/github/KerbalMissile/Northstar'
 license: restricted
 x_netkan_version_edit: ^v?(?<version>.+)$
