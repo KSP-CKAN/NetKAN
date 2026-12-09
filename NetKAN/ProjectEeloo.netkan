@@ -1,0 +1,25 @@
+identifier: ProjectEeloo
+$kref: '#/ckan/github/Notallyourway1/ProjectEeloo'
+license: MIT
+install:
+  - find: ProjectPluto
+    install_to: GameData
+---
+identifier: ProjectEeloo
+$kref: '#/ckan/spacedock/4919'
+tags:
+  - graphics
+  - parts
+  - plugin
+  - combat
+  - uncrewed
+depends:
+  - name: ModuleManager
+suggests:
+  - name: BDArmory
+  - name: StockWaterfallEffects
+  - name: Waterfall
+install:
+  - find: ProjectPluto
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
