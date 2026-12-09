@@ -1,8 +1,8 @@
-identifier: CommnetBypass
+identifier: CommNetBypass
 $kref: '#/ckan/spacedock/4758'
 tags:
   - plugin
-install:
-  - find: CommNetBypass
-    install_to: GameData
+  - comms
+depends:
+  - name: Harmony2
 x_via: Automated SpaceDock CKAN submission
