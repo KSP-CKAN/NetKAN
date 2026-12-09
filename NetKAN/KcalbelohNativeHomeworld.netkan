@@ -11,4 +11,6 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
+    min_version: 2:release-1.12.1-255
+  - name: KcalbelohSystem
 x_via: Automated SpaceDock CKAN submission
