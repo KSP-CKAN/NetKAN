@@ -1,0 +1,21 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "SpaceSalvageContracts",
+    "name": "Space Salvage Contracts",
+    "abstract": "Contract Configurator contracts that pay you to grab real debris in orbit with a claw and bring it home.",
+    "author": "celino",
+    "$kref": "#/ckan/github/celino/SpaceSalvageContracts",
+    "$vref": "#/ckan/ksp-avc",
+    "license": "MIT",
+    "tags": [ "config", "career" ],
+    "depends": [
+        { "name": "ContractConfigurator", "min_version": "v2.14.0" }
+    ],
+    "install": [
+        { "find": "SpaceSalvageContracts", "install_to": "GameData/ContractPacks" }
+    ],
+    "resources": {
+        "bugtracker": "https://github.com/celino/SpaceSalvageContracts/issues",
+        "repository": "https://github.com/celino/SpaceSalvageContracts"
+    }
+}
