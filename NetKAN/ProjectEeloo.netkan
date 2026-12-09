@@ -1,5 +1,5 @@
 identifier: ProjectEeloo
-$kref: '#/ckan/github/Notallyourway1/ProjectPluto'
+$kref: '#/ckan/github/Notallyourway1/ProjectEeloo'
 license: MIT
 install:
   - find: ProjectPluto
@@ -16,6 +16,7 @@ tags:
 depends:
   - name: ModuleManager
 suggests:
+  - name: BDArmory
   - name: StockWaterfallEffects
   - name: Waterfall
 install:
