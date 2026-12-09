@@ -1,0 +1,9 @@
+identifier: Scribe
+abstract: >-
+  A ledger inside your save: when funds, science and reputation changed, by how
+  much, and the reason KSP gave.
+$kref: '#/ckan/github/celino/Scribe'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - career
