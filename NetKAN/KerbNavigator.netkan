@@ -7,7 +7,7 @@ tags:
   - plugin
   - control
   - information
-suggests:
+depends:
   - name: Harmony2
 resources:
   homepage: https://sergiuszpi.github.io/KerbNavigator/
