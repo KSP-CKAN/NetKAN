@@ -7,6 +7,9 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
+  - name: ParallaxContinued
+  - name: Polytriussystemcore
+  - name: Harmony2
 install:
   - find: 000_Polytrius
     install_to: GameData
