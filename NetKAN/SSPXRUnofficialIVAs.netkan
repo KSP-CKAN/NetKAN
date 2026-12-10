@@ -1,0 +1,13 @@
+identifier: SSPXRUnofficialIVAs
+$kref: '#/ckan/spacedock/4954'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - crewed
+  - first-person
+depends:
+  - name: ModuleManager
+install:
+  - find: AstraStation
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
