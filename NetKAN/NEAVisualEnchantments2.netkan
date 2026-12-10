@@ -1,0 +1,8 @@
+identifier: NEAVisualEnchantments2
+$kref: '#/ckan/spacedock/4743'
+tags:
+  - config
+install:
+  - find: ContentNEA
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
