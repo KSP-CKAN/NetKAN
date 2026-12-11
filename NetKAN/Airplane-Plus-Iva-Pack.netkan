@@ -1,7 +1,10 @@
 spec_version: v1.4
 identifier: Airplane-Plus-Iva-Pack
 name: Airplane Plus IVA Pack
-abstract: Functional IVAs for the Airplane Plus cockpits, built with ASET props and MAS.
+abstract: Functional IVAs for the Airplane Plus cockpits with ASET props and MAS.
+author:
+  - Rjoande
+  - Thilen03
 $kref: '#/ckan/github/Rjoande/Airplane-Plus-IVA-Pack'
 $vref: '#/ckan/ksp-avc'
 x_netkan_version_edit: '^[vV]?(?<version>.+)$'
