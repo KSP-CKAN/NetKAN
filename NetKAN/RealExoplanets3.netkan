@@ -1,4 +1,8 @@
 identifier: RealExoplanets3
+$kref: '#/ckan/github/KerbalMissile/Real-Exoplanets-3'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: RealExoplanets3
 $kref: '#/ckan/spacedock/4957'
 tags:
   - config
