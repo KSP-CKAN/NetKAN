@@ -1,0 +1,12 @@
+identifier: RealExoplanets3
+$kref: '#/ckan/spacedock/4957'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: REX3
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
