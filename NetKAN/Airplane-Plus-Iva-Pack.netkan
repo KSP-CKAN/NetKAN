@@ -1,0 +1,30 @@
+spec_version: v1.4
+identifier: Airplane-Plus-Iva-Pack
+name: Airplane Plus IVA Pack
+abstract: Functional IVAs for the Airplane Plus cockpits, built with ASET props and MAS.
+$kref: '#/ckan/github/Rjoande/Airplane-Plus-IVA-Pack'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+x_netkan_github:
+  prereleases: false
+license:
+  - CC-BY-NC-SA-4.0
+  - CC-BY-SA-4.0
+  - CC-BY-NC-SA-3.0
+  - GPL-3.0
+# resources:
+#   homepage: forum thread, to add before the NetKAN pull request
+tags:
+  - config
+  - crewed
+  - first-person
+depends:
+  - name: ModuleManager
+  - name: AirplanePlus
+  - name: ASETProps
+  - name: ASETAvionics
+  - name: AvionicsSystems
+  - name: Reviva
+  - name: B9PartSwitch
+supports:
+  - name: FreeIva
