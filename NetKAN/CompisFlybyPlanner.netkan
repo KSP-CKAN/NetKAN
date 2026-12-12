@@ -1,0 +1,18 @@
+spec_version: v1.4
+identifier: CompisFlybyPlanner
+name: Compi's Flyby Planner
+abstract: In-game multi-gravity-assist, launch-to-asymptote (MechJeb PVG), live LEO ejection, and finite-SOI MCC planner for KSP 1.12 (RSS/RO/RP-1 & Stock).
+author: Compi
+$kref: '#/ckan/github/compi2k/CompisFlybyPlanner'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - information
+  - control
+suggests:
+  - name: MechJeb2
+  - name: RealSolarSystem
+install:
+  - find: CompisFlybyPlanner
+    install_to: GameData
