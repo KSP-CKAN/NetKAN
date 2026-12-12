@@ -1,0 +1,12 @@
+identifier: KaioSpace3
+$kref: '#/ckan/github/EritoKaio/KaioSpace3'
+---
+identifier: KaioSpace3
+$kref: '#/ckan/spacedock/4937'
+tags:
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: Waterfall
+x_via: Automated SpaceDock CKAN submission
