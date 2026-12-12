@@ -1,5 +1,6 @@
 identifier: KaioSpace3
 $kref: '#/ckan/github/EritoKaio/KaioSpace3'
+x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: KaioSpace3
 $kref: '#/ckan/spacedock/4937'
