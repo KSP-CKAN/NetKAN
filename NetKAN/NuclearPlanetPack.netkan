@@ -1,0 +1,26 @@
+spec_version: v1.34
+identifier: NuclearPlanetPack
+$kref: '#/ckan/github/Nuclear28/NuclearPlanetPack'
+name: NuclearPlanetPack
+abstract: A custom KSP planet pack adding 6 unique worlds and moons with full Parallax, Scatterer, EVE, and localization support.
+author: Nuclear28
+license: MIT
+release_status: stable
+ksp_version_min: "1.12.0"
+ksp_version_max: "1.12.99"
+resources:
+  homepage: https://github.com/Nuclear28/NuclearPlanetPack
+  repository: https://github.com/Nuclear28/NuclearPlanetPack
+  bugtracker: https://github.com/Nuclear28/NuclearPlanetPack/issues
+install:
+  - find: NuclearPlanetPack
+    install_to: GameData
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+recommends:
+  - name: ParallaxContinued
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
+  - name: PlanetShine
+  - name: DistantObject
