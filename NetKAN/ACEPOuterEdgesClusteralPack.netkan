@@ -1,0 +1,12 @@
+identifier: ACEPOuterEdgesClusteralPack
+$kref: '#/ckan/spacedock/4338'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: Outer Edges
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
