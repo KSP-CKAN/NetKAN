@@ -1,0 +1,13 @@
+identifier: ACEPInterstellarStarterPack
+$kref: '#/ckan/spacedock/4331'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+install:
+  - find: StarterPack
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
