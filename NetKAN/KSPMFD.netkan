@@ -1,0 +1,26 @@
+identifier: KSPMFD
+name: KSP MFD
+abstract: >-
+  A RasterPropMonitor-style multi-function display on a second tablet or phone: 14 pages
+  (attitude, docking alignment, navigation, MechJeb, graphs, stages, resources, landing,
+  orbit, crew, science) with buttons around the screen, driven through kRPC. Windows only; runs KSPMFD.exe.
+author: Vespertulo
+$kref: '#/ckan/github/Vespertulo/KSPMFD/asset_match/KSPMFD-[0-9.]+\.zip'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://github.com/Vespertulo/KSPMFD
+  repository: https://github.com/Vespertulo/KSPMFD
+  bugtracker: https://github.com/Vespertulo/KSPMFD/issues
+tags:
+  - app
+  - information
+  - control
+depends:
+  - name: kRPC
+    min_version: v0.8.0
+recommends:
+  - name: MechJeb2
+install:
+  - find: KSPMFD
+    install_to: GameData
