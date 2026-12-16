@@ -1,0 +1,11 @@
+identifier: Physicschute
+$kref: '#/ckan/spacedock/4975'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+install:
+  - find: physicschute
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
