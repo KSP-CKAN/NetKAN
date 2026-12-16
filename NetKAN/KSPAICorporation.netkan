@@ -1,0 +1,13 @@
+identifier: KSPAICorporation
+$kref: '#/ckan/github/Zoose-code/KSPAICorporation'
+---
+identifier: KSPAICorporation
+$kref: '#/ckan/spacedock/4956'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+  - plugin
+  - tech-tree
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
