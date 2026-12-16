@@ -1,11 +1,14 @@
 identifier: Parsek
 name: Parsek
 abstract: >-
-  Time-rewind mission recording and logistics. Record missions, return to an earlier time,
-  and watch them play out alongside you while you fly new ones.
+  Persistent universe KSP with a timeline you can rewind: parallel and
+  rewatchable missions, re-flyable dropped stages, automated supply routes,
+  mission profiles and more.
 description: >-
-  Parsek changes a lot of KSP's internal systems (career, contracts, crew, saves, time warp,
-  vessels). Most other mods are not supported; see the Supported Mods list on GitHub.
+  Parsek changes many of KSP's core systems: career, crew, contracts, saving
+  and loading, time warp and how vessels appear. Check the Supported Mods list
+  on GitHub for the mods tested with it. Parsek backs up an existing save the
+  first time it opens it.
 license: MIT
 $kref: '#/ckan/github/vl3c/Parsek/asset_match/^Parsek-v.+\.zip$'
 $vref: '#/ckan/ksp-avc'
