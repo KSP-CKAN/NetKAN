@@ -1,0 +1,16 @@
+identifier: Jupiter1998LostinSpace1998Jupiter1Jupiter2
+$kref: '#/ckan/spacedock/4960'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - crewed
+  - first-person
+  - parts
+install:
+  - find: Jupiter1998
+    install_to: GameData
+    filter_regexp: \.craft$
+  - file: Ships/VAB/Jupiter_1_Armored_Launch.craft
+    install_to: Ships/VAB
+  - file: Ships/VAB/Jupiter_2_Standalone.craft
+    install_to: Ships/VAB
+x_via: Automated SpaceDock CKAN submission
