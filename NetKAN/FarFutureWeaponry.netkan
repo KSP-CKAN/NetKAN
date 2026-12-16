@@ -1,0 +1,11 @@
+identifier: FarFutureWeaponry
+$kref: '#/ckan/github/waxedlightlyweatheredcutcopperstair001/FarFutureWeaponry'
+---
+identifier: FarFutureWeaponry
+$kref: '#/ckan/spacedock/4936'
+tags:
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
