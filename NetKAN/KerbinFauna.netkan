@@ -1,23 +1,17 @@
 identifier: KerbinFauna
-name: Kerbin Fauna
-abstract: >-
-  Herds, flocks, schools and predators of alien animals on Kerbin,
-  with wildlife cameras and photo science
 $kref: '#/ckan/github/Lost-Phoeniix/KerbinFauna'
 $vref: '#/ckan/ksp-avc'
-license:
-  - MIT
-  - CC-BY-4.0
-  - CC-BY-SA-3.0
-  - CC-BY-NC-4.0
-  - CC-BY-NC-SA-4.0
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: restricted
+---
+identifier: KerbinFauna
+$kref: '#/ckan/spacedock/4974'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: restricted
 tags:
   - plugin
   - parts
   - science
-  - graphics
-recommends:
+depends:
   - name: ModuleManager
-install:
-  - find: KerbinFauna
-    install_to: GameData
