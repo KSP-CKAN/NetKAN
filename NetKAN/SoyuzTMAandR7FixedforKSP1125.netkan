@@ -4,19 +4,18 @@ $vref: '#/ckan/ksp-avc'
 tags:
   - crewed
   - first-person
+  - graphics
   - parts
+  - plugin
 depends:
   - name: ModuleManager
-  - name: ASETProps
-  - name: RasterPropMonitor-Core
+  - name: Waterfall
 install:
-  - find: DECQ_R7
+  - find: ''
     install_to: GameData
-  - find: SOYUZ_SPACECRAFT
-    install_to: GameData
-  - find: SSTU
-    install_to: GameData
-  - find: VAB
-    install_to: Ships
-    include_only_regexp: \.craft$
+    filter_regexp: \.craft$
+  - file: VAB/联盟号.craft
+    install_to: Ships/VAB
+  - file: VAB/进步号货运飞船.craft
+    install_to: Ships/VAB
 x_via: Automated SpaceDock CKAN submission
