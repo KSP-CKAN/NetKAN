@@ -1,0 +1,21 @@
+identifier: ClickThroughBlockerSimplified
+$kref: '#/ckan/github/Halbann/ClickThroughBlocker'
+$vref: '#/ckan/ksp-avc'
+---
+identifier: ClickThroughBlockerSimplified
+name: Click-through Blocker Simplified
+author: Halban
+$kref: '#/ckan/spacedock/4980'
+$vref: '#/ckan/ksp-avc'
+license: LGPL-3.0
+tags:
+  - plugin
+provides:
+  - ClickThroughBlocker
+conflicts:
+  - name: ClickThroughBlocker
+depends:
+  - name: Harmony2
+install:
+  - find: 000_ClickThroughBlocker
+    install_to: GameData
