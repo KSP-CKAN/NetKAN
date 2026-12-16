@@ -1,0 +1,33 @@
+{
+    "spec_version": "v1.18",
+    "identifier": "KSPShipyard",
+    "name": "KSPShipyard",
+    "abstract": "Build craft from other craft: design with KSP's own editor on a construction craft's docking port, in place in the live flight scene, then build it with resources and engineers.",
+    "author": "Robert-Hoffman04",
+    "$kref": "#/ckan/github/Robert-Hoffman04/KSPShipyard",
+    "$vref": "#/ckan/ksp-avc",
+    "license": "unlicense",
+    "tags": [
+        "plugin",
+        "parts",
+        "editor"
+    ],
+    "resources": {
+        "repository": "https://github.com/Robert-Hoffman04/KSPShipyard",
+        "bugtracker": "https://github.com/Robert-Hoffman04/KSPShipyard/issues"
+    },
+    "depends": [
+        { "name": "Harmony2" },
+        { "name": "ModuleManager" }
+    ],
+    "suggests": [
+        { "name": "CommunityResourcePack" },
+        { "name": "ExtraplanetaryLaunchpads" }
+    ],
+    "supports": [
+        { "name": "B9PartSwitch" },
+        { "name": "ReStock" },
+        { "name": "TweakScale" },
+        { "name": "KSPCommunityFixes" }
+    ]
+}
