@@ -1,0 +1,8 @@
+identifier: SpaceXStreamUI
+$kref: '#/ckan/spacedock/4918'
+tags:
+  - plugin
+install:
+  - find: SpaceXUI
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
