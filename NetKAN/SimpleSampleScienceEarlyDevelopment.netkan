@@ -1,0 +1,16 @@
+identifier: SimpleSampleScienceEarlyDevelopment
+$kref: '#/ckan/github/Red-Frontier/SimpleSampleScience'
+$vref: '#/ckan/ksp-avc'
+---
+identifier: SimpleSampleScienceEarlyDevelopment
+$kref: '#/ckan/spacedock/4976'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+install:
+  - find: SimpleSampleScience
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
