@@ -1,0 +1,14 @@
+identifier: PhoenixA
+$kref: '#/ckan/github/Notallyourway1/PhoenixA'
+x_netkan_version_edit: ^V?(?<version>.+)$
+---
+identifier: PhoenixA
+$kref: '#/ckan/spacedock/4955'
+tags:
+  - config
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+x_via: Automated SpaceDock CKAN submission
