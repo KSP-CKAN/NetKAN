@@ -11,7 +11,8 @@ author:
 $kref: '#/ckan/github/MuMech/MechJeb2'
 x_netkan_github:
   prereleases: false
-ksp_version: 1.12
+ksp_version_min: 1.12.0
+ksp_version_max: 1.13.99
 license: GPL-3.0
 resources:
   homepage: http://forum.kerbalspaceprogram.com/index.php?/topic/154834-*
