@@ -1,0 +1,15 @@
+identifier: RealisticRecovery
+$kref: '#/ckan/github/unizu4lx/RealisticRecovery'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: RealisticRecovery
+$kref: '#/ckan/spacedock/4958'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+install:
+  - find: RecoveryFleet
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
