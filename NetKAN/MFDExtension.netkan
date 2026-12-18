@@ -1,4 +1,3 @@
-spec_version: v1.4
 identifier: MFDExtension
 name: MFD Extension
 abstract: >-
@@ -7,7 +6,6 @@ abstract: >-
 $kref: '#/ckan/github/Rjoande/MFD-Extension'
 $vref: '#/ckan/ksp-avc'
 x_netkan_version_edit: '^[vV]?(?<version>.+)$'
-license: MIT
 resources:
   homepage: https://forum.kerbalspaceprogram.com/topic/231711-112x-mfd-extension-a-shared-module-bay-for-mas-screens/
 tags:
@@ -16,6 +14,3 @@ tags:
 depends:
   - name: ModuleManager
   - name: AvionicsSystems
-# suggests live in GameData/MFDExtension/MFDExtension.ckan (internal .ckan,
-# read from each release zip): keep them out of here, a field set in this
-# file would win over the internal one.
