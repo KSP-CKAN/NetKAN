@@ -1,0 +1,19 @@
+identifier: ASDSManager
+name: ASDS-Manager
+$kref: '#/ckan/github/tthirteenttt/ASDS-Manager/asset_match/ASDS-Manager-.*\.zip'
+$vref: '#/ckan/ksp-avc'
+abstract: >-
+  Remote ASDS barge deployment and kinematic attitude locking for KSP, paired
+  with kOS booster recovery.
+tags:
+  - plugin
+  - convenience
+  - config
+resources:
+  homepage: https://github.com/tthirteenttt/ASDS-Manager
+depends:
+  - name: ModuleManager
+  - name: GravityIssue
+suggests:
+  - name: kOS
+  - name: kOS-Falcon-GNC
