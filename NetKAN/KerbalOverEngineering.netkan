@@ -3,8 +3,8 @@ $kref: '#/ckan/github/rockmeowstar/KSP_koe'
 ---
 identifier: KerbalOverEngineering
 $kref: '#/ckan/spacedock/4787'
+$vref: '#/ckan/ksp-avc'
 tags:
   - plugin
 depends:
   - name: Harmony2
-x_via: Automated SpaceDock CKAN submission
