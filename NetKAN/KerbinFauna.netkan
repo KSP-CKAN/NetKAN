@@ -1,0 +1,17 @@
+identifier: KerbinFauna
+$kref: '#/ckan/github/Lost-Phoeniix/KerbinFauna'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: restricted
+---
+identifier: KerbinFauna
+$kref: '#/ckan/spacedock/4974'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: restricted
+tags:
+  - plugin
+  - parts
+  - science
+depends:
+  - name: ModuleManager
