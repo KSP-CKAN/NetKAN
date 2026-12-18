@@ -1,0 +1,30 @@
+spec_version: v1.26
+identifier: JNSQ-GEP-KSPedia
+name: KSPedia for JNSQ+GEP
+abstract: >-
+  KSPedia pages for JNSQ with the Grannus Expansion Pack at 2.5x: Delta-V maps,
+  antenna ranges and a Planet Wiki page for every body, Grannus included.
+author: Rjoande
+$kref: '#/ckan/github/Rjoande/KSPedia-for-JNSQ/asset_match/^JNSQ-GEP-KSPedia_v[0-9.]+\.zip$'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+x_netkan_github:
+  prereleases: false
+license: CC-BY-NC-ND-4.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/229323-kspedia-112-kspedia-for-jnsqgep-delta-v-map-planetwiki/
+  repository: https://github.com/Rjoande/KSPedia-for-JNSQ
+tags:
+  - information
+depends:
+  - name: JNSQ
+    min_version: 0.10.0
+  - name: GrannusExpansionPack
+  - any_of:
+      - name: GrannusExpansionPack-Rescale
+      - name: GrannusExpansionPack-JNSQ
+conflicts:
+  - name: JNSQ-KSPedia
+install:
+  - find: JNSQ_KSPedia
+    install_to: GameData
