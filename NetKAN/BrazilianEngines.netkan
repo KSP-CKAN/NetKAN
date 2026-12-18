@@ -1,0 +1,37 @@
+spec_version: v1.31
+identifier: BrazilianEngines
+name: BrazilianEngines
+abstract: Brazilian rocket engines for Realism Overhaul / RP-1, with a balanced stock mode - S-series, ML-BR, S50, L5/L15/L75 and Arion.
+description: >-
+  BrazilianEngines adds a collection of Brazilian rocket engines, real and
+  fictional, for Kerbal Space Program. With Realism Overhaul and RP-1 it
+  runs at real scale; without them, a ModuleManager patch rebalances it
+  for the stock Kerbol system (performance, costs, career, stock
+  plumes/sounds). Contents:
+  the IAE S-series solid motors, the complete ML-BR microlauncher
+  (Nauru N04/N09/N90, avionics, adapters, skirt and fairing), the S50 SL/Vac
+  motors of the VLM-1, the L5/L15/L75 liquid engines, the Arion family
+  and the SARA capsule. Dedicated to the 21 heroes of Alcântara.
+license: MIT
+author: Cross-Space
+$kref: '#/ckan/github/Cross-Space/BrazilianEngines'
+$vref: '#/ckan/ksp-avc'
+resources:
+  homepage: https://github.com/Cross-Space/BrazilianEngines
+  repository: https://github.com/Cross-Space/BrazilianEngines
+  bugtracker: https://github.com/Cross-Space/BrazilianEngines/issues
+tags:
+  - parts
+  - engines
+  - realism
+depends:
+  - name: ModuleManager
+recommends:
+  - name: RealismOverhaul
+  - name: ROEngines
+  - name: RealSolarSystem
+  - name: Waterfall
+  - name: RealPlume
+install:
+  - find: BrazilianEngines
+    install_to: GameData
