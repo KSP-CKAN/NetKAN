@@ -1,0 +1,20 @@
+identifier: BrazilianRockets
+$kref: '#/ckan/github/Cross-Space/BrazilianEngines'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: BrazilianRockets
+$kref: '#/ckan/spacedock/4987'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - graphics
+  - parts
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: Waterfall
+install:
+  - find: BrazilianEngines
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
