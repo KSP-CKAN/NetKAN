@@ -1,0 +1,14 @@
+identifier: Director
+$kref: '#/ckan/github/AestheticVoid/Director'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: Director
+$kref: '#/ckan/spacedock/4986'
+tags:
+  - config
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+x_via: Automated SpaceDock CKAN submission
