@@ -1,0 +1,12 @@
+identifier: KerbIntelligence
+$kref: '#/ckan/github/Legion-IX/KerbIntelligence'
+---
+identifier: KerbIntelligence
+$kref: '#/ckan/spacedock/4988'
+tags:
+  - plugin
+install:
+  - find: Kerbintelligence
+    install_to: GameData
+    filter_regexp: \.pdb$
+x_via: Automated SpaceDock CKAN submission
