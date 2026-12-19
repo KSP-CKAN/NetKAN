@@ -1,0 +1,13 @@
+identifier: TheKerbalverse
+$kref: '#/ckan/spacedock/4989'
+tags:
+  - config
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: The_Kerbalverse2
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
