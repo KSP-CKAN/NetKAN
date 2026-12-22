@@ -1,0 +1,366 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "Afterlight",
+    "name": "Afterlight: Out of the Cradle",
+    "abstract": "Build interplanetary colonies from nothing across four star systems linked by wormholes: mining and rare metals, VAB-style on-site base construction, colonists with life support, a colony panel and co-op multiplayer support. Recommended mods (checked by default) bring the star systems and parts; graphics mods are only suggested.",
+    "author": "AlarconPedro",
+    "$kref": "#/ckan/github/AlarconPedro/Afterlight/asset_match/Afterlight-Core-.*\\.zip",
+    "$vref": "#/ckan/ksp-avc/GameData/OPMIntegracoes/Afterlight.version",
+    "license": [
+        "GPL-3.0",
+        "CC-BY-NC-SA-4.0"
+    ],
+    "tags": [
+        "plugin",
+        "config",
+        "resources",
+        "parts",
+        "convenience"
+    ],
+    "resources": {
+        "homepage": "https://github.com/AlarconPedro/Afterlight",
+        "repository": "https://github.com/AlarconPedro/Afterlight",
+        "bugtracker": "https://github.com/AlarconPedro/Afterlight/issues"
+    },
+    "depends": [
+        {
+            "name": "ModuleManager"
+        },
+        {
+            "name": "Harmony2"
+        },
+        {
+            "name": "KerbalColonies"
+        },
+        {
+            "name": "ExtraPlanetaryLaunchpads"
+        },
+        {
+            "name": "CommunityResourcePack"
+        }
+    ],
+    "recommends": [
+        {
+            "name": "Kopernicus"
+        },
+        {
+            "name": "OuterPlanetsMod"
+        },
+        {
+            "name": "KcalbelohSystem"
+        },
+        {
+            "name": "KcalbelohSystem-Textures-4k"
+        },
+        {
+            "name": "KopernicusExpansionContinueder"
+        },
+        {
+            "name": "CommunityCategoryKit"
+        },
+        {
+            "name": "B9PartSwitch"
+        },
+        {
+            "name": "KerbalColoniesExtraplanetaryLaunchpadsConfig"
+        },
+        {
+            "name": "KerbalColoniesIndustrialProcesses"
+        },
+        {
+            "name": "KerbalPlanetaryBaseSystems"
+        },
+        {
+            "name": "KIS"
+        },
+        {
+            "name": "KAS"
+        },
+        {
+            "name": "SystemHeat"
+        },
+        {
+            "name": "SystemHeat-Converters"
+        },
+        {
+            "name": "SystemHeat-FissionEngines"
+        },
+        {
+            "name": "SystemHeat-Harvesters"
+        },
+        {
+            "name": "HeatControl"
+        },
+        {
+            "name": "SterlingSystemsAgency"
+        },
+        {
+            "name": "SterlingSystemsEngines"
+        },
+        {
+            "name": "SterlingSystemsEnginesFusion"
+        },
+        {
+            "name": "SterlingSystemsEnginesThermalNozzle"
+        },
+        {
+            "name": "SterlingSystemsTankage"
+        },
+        {
+            "name": "SterlingSystemsThermals"
+        },
+        {
+            "name": "SterlingSystemsThermalsPower"
+        },
+        {
+            "name": "SterlingSystemsWorldPower"
+        },
+        {
+            "name": "StationPartsExpansionRedux"
+        },
+        {
+            "name": "NearFutureSpacecraft"
+        },
+        {
+            "name": "PlanetsideExplorationTechnologies"
+        },
+        {
+            "name": "StockalikeStructures"
+        },
+        {
+            "name": "OPTSpacePlaneMain"
+        },
+        {
+            "name": "OPTReconfig"
+        },
+        {
+            "name": "DeepFreeze"
+        },
+        {
+            "name": "BackgroundResourceProcessing"
+        },
+        {
+            "name": "KerbalKonstructs"
+        },
+        {
+            "name": "KerbalStats"
+        },
+        {
+            "name": "KSPCommunityFixes"
+        },
+        {
+            "name": "KSPTextureLoader"
+        },
+        {
+            "name": "ClickThroughBlocker"
+        },
+        {
+            "name": "ToolbarController"
+        },
+        {
+            "name": "PhysicsRangeExtender"
+        },
+        {
+            "name": "CustomPreLaunchChecks"
+        },
+        {
+            "name": "CommunityDeltaVMaps-OPM"
+        },
+        {
+            "name": "REPOSoftTech-Agencies"
+        },
+        {
+            "name": "KerbalEngineerRedux"
+        },
+        {
+            "name": "MechJeb2"
+        },
+        {
+            "name": "MechJebForAll"
+        },
+        {
+            "name": "KSPBurst-Lite"
+        },
+        {
+            "name": "CosmicSerenity-Core"
+        },
+        {
+            "name": "CosmicSerenity-Anubis"
+        },
+        {
+            "name": "StarpunkCluster"
+        },
+        {
+            "name": "TACLS"
+        },
+        {
+            "name": "BackgroundResources"
+        },
+        {
+            "name": "RasterPropMonitor"
+        },
+        {
+            "name": "RasterPropMonitor-Core"
+        },
+        {
+            "name": "ASETAgency"
+        },
+        {
+            "name": "ASETAvionics"
+        },
+        {
+            "name": "ASETProps"
+        },
+        {
+            "name": "AvionicsSystems"
+        },
+        {
+            "name": "DE-IVAExtension"
+        },
+        {
+            "name": "FreeIva"
+        },
+        {
+            "name": "HabTechProps"
+        },
+        {
+            "name": "NearFutureProps"
+        },
+        {
+            "name": "ProbeControlRoomRecontrolled"
+        },
+        {
+            "name": "Reviva"
+        },
+        {
+            "name": "StationPartsExpansionRedux-IVAs"
+        },
+        {
+            "name": "VesselView"
+        },
+        {
+            "name": "VesselView-UI-RasterPropMonitor"
+        },
+        {
+            "name": "ThroughTheEyesOfaKerbal"
+        },
+        {
+            "name": "StellarEffects"
+        },
+        {
+            "name": "KcalbelohStellarEffects"
+        }
+    ],
+    "install": [
+        {
+            "find": "OPMIntegracoes",
+            "install_to": "GameData"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "SimpleConstruction"
+        }
+    ],
+    "suggests": [
+        {
+            "name": "EnvironmentalVisualEnhancements"
+        },
+        {
+            "name": "Scatterer"
+        },
+        {
+            "name": "Scatterer-config"
+        },
+        {
+            "name": "Scatterer-sunflare"
+        },
+        {
+            "name": "ScattererOPM"
+        },
+        {
+            "name": "ParallaxContinued"
+        },
+        {
+            "name": "ParallaxContinued-Planet-Textures"
+        },
+        {
+            "name": "ParallaxContinued-Scatter-Textures"
+        },
+        {
+            "name": "ParallaxContinued-Terrain-Textures"
+        },
+        {
+            "name": "OuterParallax"
+        },
+        {
+            "name": "OuterParallax-OPM"
+        },
+        {
+            "name": "CommunityTerrainTexturePack"
+        },
+        {
+            "name": "Paraterraforming"
+        },
+        {
+            "name": "Deferred"
+        },
+        {
+            "name": "TUFX"
+        },
+        {
+            "name": "Firefly"
+        },
+        {
+            "name": "PlanetShine"
+        },
+        {
+            "name": "PlanetShine-Config-Default"
+        },
+        {
+            "name": "DistantObject"
+        },
+        {
+            "name": "DistantObject-default"
+        },
+        {
+            "name": "Waterfall"
+        },
+        {
+            "name": "WaterfallRestock"
+        },
+        {
+            "name": "ReStock"
+        },
+        {
+            "name": "ReStockPlus"
+        },
+        {
+            "name": "RealWindows"
+        },
+        {
+            "name": "VaporCones"
+        },
+        {
+            "name": "RocketSoundEnhancement"
+        },
+        {
+            "name": "RocketSoundEnhancement-Config-Default"
+        },
+        {
+            "name": "HUDReplacer"
+        },
+        {
+            "name": "ZTheme"
+        },
+        {
+            "name": "Lonapse"
+        },
+        {
+            "name": "Losket"
+        },
+        {
+            "name": "KSPBurst"
+        }
+    ]
+}
