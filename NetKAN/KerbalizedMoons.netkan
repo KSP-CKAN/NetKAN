@@ -1,0 +1,13 @@
+identifier: KerbalizedMoons
+$kref: '#/ckan/spacedock/3998'
+tags:
+  - config
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: Oseuq
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
