@@ -1,0 +1,24 @@
+identifier: AscentPlanner
+name: AscentPlanner
+abstract: >-
+  Two-stage ascent trajectory planning with MechJeb stage stats and FAR
+  aerodynamics, and in-game plots.
+$kref: '#/ckan/github/wxcdwxc/AscentPlanner'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://github.com/wxcdwxc/AscentPlanner
+  repository: https://github.com/wxcdwxc/AscentPlanner
+  bugtracker: https://github.com/wxcdwxc/AscentPlanner/issues
+tags:
+  - plugin
+  - control
+  - information
+depends:
+  - name: MechJeb2
+  - name: FerramAerospaceResearchContinued
+install:
+  - find: AscentPlanner
+    install_to: GameData
+x_netkan_github:
+  prereleases: false
