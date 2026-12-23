@@ -1,0 +1,42 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "AfterlightMultiplayer",
+    "name": "Afterlight Multiplayer (client)",
+    "abstract": "Co-op client for Afterlight: Out of the Cradle, a modified Luna Multiplayer. Crews share the same ship, colonies are merged on the server, and funds, science and contracts are shared. Only connects to Afterlight Multiplayer servers (separate download on the GitHub releases page).",
+    "author": [
+        "AlarconPedro",
+        "Gabriel Vazquez"
+    ],
+    "$kref": "#/ckan/github/AlarconPedro/Afterlight/asset_match/^LMP-OPM-.*-Cliente\\.zip$",
+    "x_netkan_version_edit": {
+        "find": "^multiplayer-v(?<version>.+)$",
+        "replace": "${version}",
+        "strict": true
+    },
+    "ksp_version": "1.12",
+    "license": "MIT",
+    "tags": [
+        "plugin"
+    ],
+    "resources": {
+        "homepage": "https://github.com/AlarconPedro/Afterlight/tree/main/Multiplayer",
+        "repository": "https://github.com/AlarconPedro/Afterlight",
+        "bugtracker": "https://github.com/AlarconPedro/Afterlight/issues"
+    },
+    "depends": [
+        {
+            "name": "Harmony2"
+        }
+    ],
+    "conflicts": [
+        {
+            "name": "LunaMultiplayer"
+        }
+    ],
+    "install": [
+        {
+            "find": "LunaMultiplayer",
+            "install_to": "GameData"
+        }
+    ]
+}
