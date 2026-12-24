@@ -1,0 +1,16 @@
+identifier: NOVAsinterstellars
+$kref: '#/ckan/spacedock/4799'
+tags:
+  - graphics
+  - parts
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: B9PartSwitch
+  - name: Waterfall
+install:
+  - find: NOVA_Interstellar
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
