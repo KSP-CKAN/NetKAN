@@ -13,13 +13,14 @@ depends:
   - name: LostSunsAdapted
 recommends:
   - name: FarFutureTechnologies
+  - name: DynamicBatteryStorage
+  - name: SystemHeat
   - name: CommunityTechTree
   - name: CommunityResourcePack
-  - name: SystemHeat
   - name: VABOrganizer
 suggests:
-  - name: HeatControl
   - name: NearFutureElectrical
+  - name: HeatControl
   - name: SterlingSystemsThermals
 install:
   - find: HighPowerReactors
