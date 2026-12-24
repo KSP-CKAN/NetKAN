@@ -1,0 +1,15 @@
+identifier: SterlingSystemsCommunication
+name: Sterling Communication
+abstract: Devices for CommNet connection and for beamed power.
+$kref: '#/ckan/github/JadeOfMaar/SterlingSystems/asset_match/Communication'
+$vref: '#/ckan/ksp-avc'
+license: restricted
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: SterlingSystemsAgency
+install:
+  - find: Communication
+    install_to: GameData/SterlingSystems
