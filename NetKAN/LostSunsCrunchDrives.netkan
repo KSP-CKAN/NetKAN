@@ -10,6 +10,8 @@ depends:
   - name: B9PartSwitch
   - name: LostSunsAdapted
 recommends:
+  - name: DynamicBatteryStorage
+  - name: SystemHeat
   - name: CommunityTechTree
   - name: VABOrganizer
 suggests:
