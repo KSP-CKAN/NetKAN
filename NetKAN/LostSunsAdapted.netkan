@@ -9,12 +9,14 @@ depends:
   - name: ModuleManager
   - name: B9PartSwitch
 recommends:
+  - name: LostSunsCrunchDrives
+  - name: LostSunsHighPowerReactors
   - name: CommunityCategoryKit
 suggests:
   - name: ZTheme
-  - name: OverkillPlumes
 supports:
-  - name: OverkillPlumes
+  - name: LostSunsCrunchDrives
+  - name: LostSunsHighPowerReactors
 install:
   - find: Core
     install_to: GameData/LostSunsAdapted
