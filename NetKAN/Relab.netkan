@@ -1,0 +1,12 @@
+identifier: Relab
+$kref: '#/ckan/github/JaoVl/Relab'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: Relab
+$kref: '#/ckan/spacedock/5029'
+tags:
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
