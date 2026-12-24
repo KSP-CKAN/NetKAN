@@ -1,0 +1,12 @@
+identifier: Skywatch
+$kref: '#/ckan/github/AlexSkylark/Skywatch'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: Skywatch
+$kref: '#/ckan/spacedock/5032'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+x_via: Automated SpaceDock CKAN submission
