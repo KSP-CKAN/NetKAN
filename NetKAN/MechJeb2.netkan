@@ -21,6 +21,8 @@ tags:
   - control
 depends:
   - name: ModuleManager
+recommends:
+  - name: KSPCommunityFixes
 x_netkan_override:
   - version: 2.14.0.0
     override:

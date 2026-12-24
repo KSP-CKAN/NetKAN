@@ -1,0 +1,13 @@
+identifier: KerbNavigator
+name: Kerb Navigator
+$kref: '#/ckan/github/SergiuszPi/KerbNavigator'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - plugin
+  - control
+  - information
+depends:
+  - name: Harmony2
+resources:
+  homepage: https://sergiuszpi.github.io/KerbNavigator/

@@ -1,0 +1,10 @@
+identifier: NomanisanIsland
+$kref: '#/ckan/spacedock/4938'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - buildings
+  - config
+  - plugin
+depends:
+  - name: KerbalKonstructs
+x_via: Automated SpaceDock CKAN submission

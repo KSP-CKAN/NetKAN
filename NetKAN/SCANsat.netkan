@@ -18,6 +18,7 @@ tags:
   - resources
 depends:
   - name: ModuleManager
+  - name: KSPTextureLoader
 recommends:
   - name: ContractConfigurator
 suggests:

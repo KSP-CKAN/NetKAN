@@ -8,6 +8,6 @@ depends:
   - name: Kopernicus
   - name: OuterPlanetsMod
 install:
-  - find: PlockPlus
+  - find: BetterPlock
     install_to: GameData
 x_via: Automated SpaceDock CKAN submission

@@ -2,8 +2,10 @@ identifier: PartSculptor
 $kref: '#/ckan/github/linuxgurugamer/PartSculptor'
 ---
 identifier: PartSculptor
+abstract: PartSculptor is a part-scaling and face-morphing mod for KSP 1
 $kref: '#/ckan/spacedock/4812'
 $vref: '#/ckan/ksp-avc'
+license: CC-BY-NC-SA
 tags:
   - config
   - plugin

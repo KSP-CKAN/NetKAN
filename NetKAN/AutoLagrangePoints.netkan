@@ -1,0 +1,26 @@
+identifier: AutoLagrangePoints
+$kref: '#/ckan/spacedock/4922'
+tags:
+  - plugin
+depends:
+  - name: Kopernicus
+install:
+  - find: AutoLagrangePoints
+    install_to: GameData
+    filter:
+      - __MACOSX
+      - .DS_Store
+      - .git
+      - .gitignore
+x_via: Automated SpaceDock CKAN submission
+---
+identifier: AutoLagrangePoints
+$kref: '#/ckan/github/kapi3217/AutoLagrangePoints'
+install:
+  - find: AutoLagrangePoints
+    install_to: GameData
+    filter:
+      - __MACOSX
+      - .DS_Store
+      - .git
+      - .gitignore
