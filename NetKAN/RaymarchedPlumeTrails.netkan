@@ -1,0 +1,13 @@
+identifier: RaymarchedPlumeTrails
+$kref: '#/ckan/spacedock/4618'
+$vref: '#/ckan/ksp-avc'
+license: CC-BY-NC-SA-4.0
+tags:
+  - plugin
+  - graphics
+recommends:
+  - name: ModuleManager
+  - name: Deferred
+suggests:
+  - name: Waterfall
+  - name: AvalanchePlumes
