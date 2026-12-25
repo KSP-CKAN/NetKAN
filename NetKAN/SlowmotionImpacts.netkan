@@ -1,0 +1,13 @@
+identifier: SlowmotionImpacts
+$kref: '#/ckan/github/silkiebear/SlowMoImpacts'
+$vref: '#/ckan/ksp-avc'
+---
+identifier: SlowmotionImpacts
+$kref: '#/ckan/spacedock/4967'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+install:
+  - find: SlowMoImpacts
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
