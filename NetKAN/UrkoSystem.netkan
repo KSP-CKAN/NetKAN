@@ -1,0 +1,12 @@
+identifier: UrkoSystem
+$kref: '#/ckan/spacedock/4940'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: Urko
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
