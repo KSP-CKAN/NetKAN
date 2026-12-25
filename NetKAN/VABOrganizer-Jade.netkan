@@ -26,6 +26,7 @@ supports:
   - name: Pathfinder
   - name: RationalResourcesParts
   - name: Sandcastle
+  - name: TeaKettleRCS
 install:
   - find: VABOrganizerJade
     install_to: GameData
