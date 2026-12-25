@@ -1,7 +1,7 @@
 identifier: kRPCLabHistory
 name: kRPC Lab History
-abstract: Read processed science subject IDs for individual mobile labs through kRPC.
-license: GPL-3.0
+abstract: >-
+  Read processed science subject IDs for individual mobile labs through kRPC.
 $kref: '#/ckan/github/cthulhu666/kRPC-LabHistory/asset_match/kRPC-LabHistory-.*\.zip'
 ksp_version: 1.12.5
 tags:
@@ -9,7 +9,7 @@ tags:
   - science
 depends:
   - name: kRPC
-    min_version: '0.8.0'
+    min_version: v0.8.0
 install:
   - find: LabHistory
     install_to: GameData
