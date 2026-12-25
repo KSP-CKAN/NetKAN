@@ -4,6 +4,7 @@ $vref: '#/ckan/ksp-avc'
 license: MPL-2.0
 tags:
   - plugin
+  - information
 install:
   - find: MGA_PC
     install_to: GameData
