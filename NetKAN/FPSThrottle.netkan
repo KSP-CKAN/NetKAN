@@ -1,0 +1,15 @@
+spec_version: v1.4
+identifier: FPSThrottle
+name: FPS Throttle
+abstract: Watches the frame time in flight and switches off or slows down things you are not looking at to hold a target frame rate
+$kref: '#/ckan/github/Rjoande/FPS-Throttle'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - convenience
+depends:
+  - name: Harmony2
+supports:
+  - name: AvionicsSystems
+  - name: Firefly
