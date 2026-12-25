@@ -1,0 +1,31 @@
+identifier: LostSunsHighPowerReactors
+name: LSA - High Power Reactors
+abstract: More ways to generate massive amounts of electric charge
+$kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted'
+$vref: '#/ckan/ksp-avc'
+license: GPL-3.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232413-112x-lost-suns-adapted
+  repository: https://github.com/QuantumsHevy/LostSunsAdapted
+tags:
+  - parts
+  - config
+  - resources
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: LostSunsAdapted
+recommends:
+  - name: FarFutureTechnologies
+  - name: DynamicBatteryStorage
+  - name: SystemHeat
+  - name: CommunityTechTree
+  - name: CommunityResourcePack
+  - name: VABOrganizer
+suggests:
+  - name: NearFutureElectrical
+  - name: HeatControl
+  - name: SterlingSystemsThermals
+install:
+  - find: HighPowerReactors
+    install_to: GameData/LostSunsAdapted

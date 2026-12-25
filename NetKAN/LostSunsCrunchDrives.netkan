@@ -1,0 +1,30 @@
+identifier: LostSunsCrunchDrives
+name: LSA - Crunch Drives
+abstract: Casimir "crunch" drives of various makes and models
+$kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted'
+$vref: '#/ckan/ksp-avc'
+license: GPL-3.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232413-112x-lost-suns-adapted
+  repository: https://github.com/QuantumsHevy/LostSunsAdapted
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: LostSunsAdapted
+recommends:
+  - name: DynamicBatteryStorage
+  - name: SystemHeat
+  - name: CommunityTechTree
+  - name: VABOrganizer
+  - name: Blueshift
+suggests:
+  - name: EditorExtensionsRedux
+  - name: KerbalJointReinforcementContinued
+  - name: HangerExtenderExtended
+  - name: SterlingSystemsThermals
+  - name: SterlingSystemsStructural
+install:
+  - find: CrunchDrives
+    install_to: GameData/LostSunsAdapted
