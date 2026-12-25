@@ -3,6 +3,10 @@ name: LSA - High Power Reactors
 abstract: More ways to generate massive amounts of electric charge
 $kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted'
 $vref: '#/ckan/ksp-avc'
+license: GPL-3.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232413-112x-lost-suns-adapted
+  repository: https://github.com/QuantumsHevy/LostSunsAdapted
 tags:
   - parts
   - config
