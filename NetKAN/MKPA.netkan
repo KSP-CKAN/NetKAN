@@ -1,0 +1,20 @@
+identifier: MKPA
+name: Make KSP Playable Again (MKPA)
+abstract: >-
+  [Early Alpha] Experimental CPU optimizer, faster startup/reverts, and live
+  profiler (up to ~2x FPS on high-part ships; back up saves)
+description: >-
+  Very early alpha CPU optimization mod and live performance profiler for KSP
+  1.12.5 (x64). Bundles 25 Harmony patches (Strict and Balanced presets, all
+  live-toggleable via F8) targeting stock KSP and optional mods, background DLC
+  preloading (automatically defers to KSPCommunityFixes 1.40+), and indexed
+  audio clip lookup. UI in English, Russian, and Simplified Chinese.
+  Experimental — back up your saves before testing on important careers.
+$kref: '#/ckan/github/Nickup22/MKPA'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+tags:
+  - plugin
+  - information
+depends:
+  - name: Harmony2
