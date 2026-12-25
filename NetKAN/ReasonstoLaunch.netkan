@@ -1,0 +1,10 @@
+identifier: ReasonstoLaunch
+$kref: '#/ckan/spacedock/4992'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+install:
+  - find: ReasonsToLaunch
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
