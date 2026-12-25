@@ -1,0 +1,12 @@
+identifier: CustomScreen
+$kref: '#/ckan/github/alonso49noob/customscreen'
+---
+identifier: CustomScreen
+$kref: '#/ckan/spacedock/4916'
+tags:
+  - config
+  - plugin
+install:
+  - find: CustomLoadingScreens
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
