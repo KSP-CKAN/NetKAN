@@ -3,6 +3,10 @@ name: LSA - Crunch Drives
 abstract: Casimir "crunch" drives of various makes and models
 $kref: '#/ckan/github/QuantumsHevy/LostSunsAdapted'
 $vref: '#/ckan/ksp-avc'
+license: GPL-3.0
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232413-112x-lost-suns-adapted
+  repository: https://github.com/QuantumsHevy/LostSunsAdapted
 tags:
   - parts
 depends:
