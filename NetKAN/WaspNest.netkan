@@ -1,0 +1,12 @@
+identifier: WaspNest
+$kref: '#/ckan/spacedock/5004'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+suggests:
+  - name: TiltEm-Continued
+x_via: Automated SpaceDock CKAN submission
