@@ -2,13 +2,9 @@ spec_version: v1.4
 identifier: FPSThrottle
 name: FPS Throttle
 abstract: Watches the frame time in flight and switches off or slows down things you are not looking at to hold a target frame rate
-author: Rjoande
 $kref: '#/ckan/github/Rjoande/FPS-Throttle'
 $vref: '#/ckan/ksp-avc'
 x_netkan_version_edit: '^[vV]?(?<version>.+)$'
-license: MIT
-resources:
-  homepage: https://forum.kerbalspaceprogram.com/topic/232377-*
 tags:
   - plugin
   - convenience
