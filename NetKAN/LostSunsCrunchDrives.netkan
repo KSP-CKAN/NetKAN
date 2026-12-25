@@ -18,14 +18,13 @@ recommends:
   - name: SystemHeat
   - name: CommunityTechTree
   - name: VABOrganizer
+  - name: Blueshift
 suggests:
   - name: EditorExtensionsRedux
   - name: KerbalJointReinforcementContinued
   - name: HangerExtenderExtended
   - name: SterlingSystemsThermals
   - name: SterlingSystemsStructural
-supports:
-  - name: Blueshift
 install:
   - find: CrunchDrives
     install_to: GameData/LostSunsAdapted
