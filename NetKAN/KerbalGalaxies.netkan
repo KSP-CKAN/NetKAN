@@ -1,4 +1,4 @@
-identifier: KERBALGALAXIES
+identifier: KerbalGalaxies
 $kref: '#/ckan/spacedock/4990'
 tags:
   - config
@@ -6,7 +6,4 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
-install:
-  - find: KerbalGalaxies
-    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
