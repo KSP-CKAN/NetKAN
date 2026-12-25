@@ -1,4 +1,4 @@
-identifier: TheWaspNest
+identifier: WaspNest
 $kref: '#/ckan/spacedock/5004'
 tags:
   - config
@@ -8,7 +8,4 @@ depends:
   - name: ModuleManager
   - name: Kopernicus
   - name: VertexMitchellNetravaliHeightMap
-install:
-  - find: WaspNest
-    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
