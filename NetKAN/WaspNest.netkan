@@ -3,7 +3,6 @@ $kref: '#/ckan/spacedock/5004'
 tags:
   - config
   - planet-pack
-  - plugin
 depends:
   - name: ModuleManager
   - name: Kopernicus
