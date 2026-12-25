@@ -1,16 +1,16 @@
-identifier: SimpleSampleScienceEarlyDevelopment
+identifier: SimpleSampleScience
 $kref: '#/ckan/github/Red-Frontier/SimpleSampleScience'
 $vref: '#/ckan/ksp-avc'
 ---
-identifier: SimpleSampleScienceEarlyDevelopment
+identifier: SimpleSampleScience
 $kref: '#/ckan/spacedock/4976'
 $vref: '#/ckan/ksp-avc'
 tags:
   - config
   - plugin
+  - science
 depends:
   - name: ModuleManager
-install:
-  - find: SimpleSampleScience
-    install_to: GameData
+  - name: ToolbarController
+  - name: ClickThroughBlocker
 x_via: Automated SpaceDock CKAN submission
