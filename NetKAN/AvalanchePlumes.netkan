@@ -11,6 +11,8 @@ depends:
   - name: ModuleManager
   - name: Waterfall
   - name: SmokeScreen
+  - name: Shabby
+  - name: Harmony2
 conflicts:
   - name: SRBWaterfallEffects
 install:
