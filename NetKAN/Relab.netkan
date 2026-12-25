@@ -4,9 +4,15 @@ x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: Relab
 $kref: '#/ckan/spacedock/5029'
+x_netkan_version_edit: ^v?(?<version>.+)$
 tags:
   - parts
   - plugin
+  - science
+  - comms
+  - convenience
 depends:
   - name: ModuleManager
+suggests:
+  - name: BetterTimeWarpCont
 x_via: Automated SpaceDock CKAN submission
