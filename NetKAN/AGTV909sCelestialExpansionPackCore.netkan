@@ -1,0 +1,12 @@
+identifier: AGTV909sCelestialExpansionPackCore
+$kref: '#/ckan/spacedock/4332'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: AGTV909Celestials
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
