@@ -1,0 +1,17 @@
+identifier: JNSQReborn
+$kref: '#/ckan/spacedock/4437'
+tags:
+  - buildings
+  - career
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: KerbalKonstructs
+  - name: ContractConfigurator
+  - name: VertexMitchellNetravaliHeightMap
+install:
+  - find: ''
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
