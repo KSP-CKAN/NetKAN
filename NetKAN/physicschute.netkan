@@ -1,11 +1,13 @@
-identifier: Physicschute
+identifier: physicschute
+name: Physicschute
 $kref: '#/ckan/spacedock/4975'
+x_netkan_version_edit: ^\s*(?<version>.*?)\s*$
 tags:
   - config
   - plugin
+  - physics
 depends:
   - name: ModuleManager
-install:
-  - find: physicschute
-    install_to: GameData
+suggests:
+  - name: RealChute
 x_via: Automated SpaceDock CKAN submission
