@@ -5,11 +5,13 @@ $kref: '#/ckan/github/JadeOfMaar/SterlingSystems/asset_match/Communication'
 $vref: '#/ckan/ksp-avc'
 license: restricted
 tags:
+  - comms
   - parts
 depends:
   - name: ModuleManager
   - name: B9PartSwitch
   - name: SterlingSystemsAgency
+    min_version: '0.7'
 install:
   - find: Communication
     install_to: GameData/SterlingSystems
