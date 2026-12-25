@@ -7,6 +7,11 @@ depends:
   - name: ModuleManager
   - name: Kopernicus
   - name: VertexMitchellNetravaliHeightMap
+  - name: KcalbelohSystem-Textures
+suggests:
+  - name: EnvironmentalVisualEnhancements
+  - name: Scatterer
+  - name: SigmaDimensions
 install:
   - find: ACEPKerbolAdditions
     install_to: GameData
