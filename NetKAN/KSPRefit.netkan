@@ -1,0 +1,10 @@
+identifier: KSPRefit
+$kref: '#/ckan/spacedock/4931'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+install:
+  - find: SaturnMods
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
