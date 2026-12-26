@@ -1,0 +1,15 @@
+identifier: KerbalGuidanceSystems
+$kref: '#/ckan/github/JstOnGit/KerbalGuidanceSystems'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: KerbalGuidanceSystems
+$kref: '#/ckan/spacedock/5042'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+  - plugin
+install:
+  - find: ''
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
