@@ -1,0 +1,12 @@
+identifier: VicesFuges
+$kref: '#/ckan/spacedock/5006'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - crewed
+  - first-person
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+x_via: Automated SpaceDock CKAN submission
