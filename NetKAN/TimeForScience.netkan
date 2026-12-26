@@ -12,5 +12,7 @@ tags:
   - science
 depends:
   - name: Harmony2
+  - name: ToolbarController
 conflicts:
   - name: ExperimentsTakeTime
+  - name: Kerbalism
