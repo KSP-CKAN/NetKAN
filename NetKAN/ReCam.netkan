@@ -1,0 +1,25 @@
+identifier: ReCam
+$kref: '#/ckan/github/MangoTechKSP/ReCam/asset_match/^ReCam-[0-9.]+\.zip$'
+name: ReCam
+author: MangoTechKSP
+abstract: Photographic camera controls, TUFX profile support and editable flight replays for ReAtmo.
+license: AGPL-3.0
+ksp_version: 1.12.5
+description: >-
+  Adjust the lens, focus, exposure and sensor, freeze flight physics with EasyPause,
+  or record a flight with game audio and frame it again from a different camera.
+  ReCam can render a replay offline at up to 4K 120 fps.
+  MP4 export requires a separately installed FFmpeg. The optional standalone
+  export utility is available in the GitHub release archive.
+resources:
+  homepage: https://github.com/MangoTechKSP/ReCam
+  repository: https://github.com/MangoTechKSP/ReCam
+  bugtracker: https://github.com/MangoTechKSP/ReCam/issues
+tags:
+  - graphics
+  - plugin
+depends:
+  - name: ReAtmo
+install:
+  - file: GameData/ReCam
+    install_to: GameData
