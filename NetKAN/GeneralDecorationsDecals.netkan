@@ -1,0 +1,10 @@
+identifier: GeneralDecorationsDecals
+$kref: '#/ckan/spacedock/5036'
+tags:
+  - parts
+depends:
+  - name: B9PartSwitch
+install:
+  - find: DecorationDecal
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
