@@ -1,0 +1,37 @@
+identifier: ReCity
+$kref: '#/ckan/github/MangoTechKSP/ReCity/asset_match/^ReCity-Sol-[0-9.]+\.zip$'
+name: ReCity
+author: MangoTechKSP
+abstract: Real-world cities and landmarks for full-scale Sol Earth with ReAtmo.
+license: AGPL-3.0
+ksp_version: 1.12.5
+description: >-
+  Requires a separately configured full-scale Sol Earth (Real) with terrain
+  and textures, Windows x64 and Direct3D 11. Read the installation guide first.
+  Do not install the EVE or Scatterer runtimes with ReAtmo.
+  Includes an offline atlas, custom landmarks, moving traffic, vegetation,
+  weather effects and an optional local photo search tool in ReCityPhoto.
+  Press Alt+Y in flight. Additional map downloads can be disabled.
+resources:
+  homepage: https://github.com/MangoTechKSP/ReCity
+  repository: https://github.com/MangoTechKSP/ReCity
+  manual: https://github.com/MangoTechKSP/ReCity#installation
+  bugtracker: https://github.com/MangoTechKSP/ReCity/issues
+tags:
+  - graphics
+  - plugin
+depends:
+  - name: ReAtmo
+  - name: Harmony2
+  - name: Kopernicus
+    min_version: '2:release-1.12.1-242'
+  - name: ParallaxContinued
+    min_version: '1.0.3'
+conflicts:
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
+install:
+  - file: GameData/ReCity
+    install_to: GameData
+  - file: ReCityPhoto
+    install_to: GameRoot
