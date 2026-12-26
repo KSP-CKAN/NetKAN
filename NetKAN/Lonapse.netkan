@@ -1,5 +1,7 @@
 identifier: Lonapse
-$kref: '#/ckan/github/D3rpyy/KSP-Lonapse'
+$kref: '#/ckan/github/D3rpyy/KSP-Lonapse/asset_match/^Lonapse-[0-9.]+\.zip$'
+x_netkan_github:
+  prereleases: false
 x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: Lonapse
@@ -15,5 +17,7 @@ tags:
   - crewed
 depends:
   - name: ModuleManager
+suggests:
+  - name: LonapseEnglishVoices
 conflicts:
   - name: Chatterer
