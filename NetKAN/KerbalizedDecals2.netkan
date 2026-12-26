@@ -1,0 +1,8 @@
+identifier: KerbalizedDecals2
+$kref: '#/ckan/spacedock/5038'
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+x_via: Automated SpaceDock CKAN submission
