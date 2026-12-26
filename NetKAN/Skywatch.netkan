@@ -1,0 +1,21 @@
+identifier: Skywatch
+$kref: '#/ckan/github/AlexSkylark/Skywatch'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: Skywatch
+$kref: '#/ckan/spacedock/5032'
+$vref: '#/ckan/ksp-avc'
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+tags:
+  - plugin
+  - career
+  - science
+depends:
+  - name: Harmony2
+recommends:
+  - name: ModuleManager
+conflicts:
+  - name: ResearchBodies
