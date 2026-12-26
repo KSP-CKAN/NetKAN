@@ -13,6 +13,7 @@ description: >-
   EasyPause, or record a flight with game audio and frame it again from a
   different camera.
   ReCam can render a replay offline at up to 4K 120 fps.
+  The top toolbar can be moved below the stock altimeter in UI settings.
   MP4 export requires a separately installed FFmpeg. The optional standalone
   export utility is available in the GitHub release archive.
 resources:
