@@ -7,16 +7,19 @@ x_netkan_version_edit:
 ---
 identifier: ShineFix
 $kref: '#/ckan/spacedock/3764'
-license: open-source
+license: GPL-3.0
 resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/225969-1125-shinefix-adds-proper-reflections-to-kerbal-space-program-1/
   license: https://github.com/rockmeowstar/KSP_ShineFix/blob/main/LICENSE
 tags:
   - config
+  - plugin
+  - graphics
 depends:
   - name: ModuleManager
   - name: Harmony2
   - name: Deferred
   - name: Shabby
 install:
-  - find: 000_ShineFix
+  - find: 000_ShineFixDynamic
     install_to: GameData

@@ -1,0 +1,17 @@
+identifier: KRAB
+name: KRAB-9000
+$kref: '#/ckan/github/Rjoande/KRAB'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - parts
+  - control
+depends:
+  - name: BreakingGround-DLC
+  - name: Harmony2
+  - name: ModuleManager
+suggests:
+  - name: KRILL
+supports:
+  - name: LoadingTipsPlus

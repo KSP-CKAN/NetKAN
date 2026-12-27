@@ -1,0 +1,16 @@
+identifier: MFDExtension
+name: MFD Extension
+abstract: >-
+  Additive pages for the MAS BasicMFD: a shared bay for other avionics mods,
+  plus crew alerting, electrical and thermal pages
+$kref: '#/ckan/github/Rjoande/MFD-Extension'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/231711-112x-mfd-extension-a-shared-module-bay-for-mas-screens/
+tags:
+  - plugin
+  - information
+depends:
+  - name: ModuleManager
+  - name: AvionicsSystems

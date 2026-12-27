@@ -1,0 +1,12 @@
+identifier: RCSAdvancedActions
+$kref: '#/ckan/github/Sapphia15/RCSAdvancedActions'
+name: RCS Advanced Actions
+abstract: Adds RCS attitude control toggle action
+license: MIT
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - convenience
+  - editor
+depends:
+  - name: ModuleManager

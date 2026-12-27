@@ -1,0 +1,14 @@
+identifier: RealCam
+$kref: '#/ckan/spacedock/4928'
+author:
+  - Quasy
+  - Saturn_Aerospace
+license: unrestricted
+tags:
+  - plugin
+  - config
+  - graphics
+depends:
+  - name: ModuleManager
+  - name: HullcamVDSContinued
+x_via: Automated SpaceDock CKAN submission

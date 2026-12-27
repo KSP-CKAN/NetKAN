@@ -1,0 +1,11 @@
+identifier: KRILL
+$kref: '#/ckan/github/Rjoande/KRILL'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - control
+  - convenience
+depends:
+  - name: ModuleManager
+  - name: ToolbarController

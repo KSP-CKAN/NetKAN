@@ -1,0 +1,11 @@
+identifier: FarHorizons
+name: Far Horizons Science
+$kref: '#/ckan/github/codingsushi79/farhorizons'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - parts
+  - science
+depends:
+  - name: ModuleManager

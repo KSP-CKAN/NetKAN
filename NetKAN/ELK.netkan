@@ -1,0 +1,15 @@
+identifier: ELK
+name: ELK - Extended Logic Keys
+$kref: '#/ckan/github/Rjoande/ELK'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - control
+  - convenience
+depends:
+  - name: ToolbarController
+suggests:
+  - name: AtmosphereAutopilot
+  - name: MechJeb2
+  - name: NavUtilitiesUpdated

@@ -1,0 +1,15 @@
+identifier: AdditionalSpinDrives
+$kref: '#/ckan/spacedock/4720'
+license: restricted
+tags:
+  - graphics
+  - parts
+depends:
+  - name: ModuleManager
+  - name: Waterfall
+  - name: SpinDrive
+  - name: FarFutureTechnologies
+install:
+  - find: AdditionalSpinDrives
+    install_to: GameData/AcelAerospatiale
+x_via: Automated SpaceDock CKAN submission

@@ -1,0 +1,14 @@
+identifier: KcalbelohStellarEffects
+$kref: '#/ckan/spacedock/4785'
+tags:
+  - config
+  - graphics
+depends:
+  - name: ModuleManager
+  - name: StellarEffects
+    min_version: v1.1.0
+  - name: KcalbelohSystem
+install:
+  - find: Kcalbeloh-StellarEffects
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission

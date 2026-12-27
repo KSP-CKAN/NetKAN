@@ -1,0 +1,11 @@
+identifier: ApproachAutopilot
+$kref: '#/ckan/github/Rjoande/ApproachAutopilot'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - control
+depends:
+  - name: AtmosphereAutopilot
+  - name: NavUtilitiesUpdated
+    min_version: 0.8.1

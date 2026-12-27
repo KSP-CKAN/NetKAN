@@ -1,0 +1,19 @@
+identifier: SubTrim
+name: SubTrim
+$kref: '#/ckan/github/Skizzy-create/SubTrim'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^v?(?<version>.+)$'
+tags:
+  - plugin
+  - config
+  - control
+  - physics
+depends:
+  - name: ModuleManager
+suggests:
+  - name: BDArmoryForRunwayProject
+supports:
+  - name: KerbalPowersNaval
+  - name: BuoyancyAdjuster
+  - name: WildBlueTools
+  - name: HullBreach

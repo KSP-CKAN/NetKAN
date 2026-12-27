@@ -1,0 +1,7 @@
+identifier: R15Gas
+$kref: '#/ckan/spacedock/4875'
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission

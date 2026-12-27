@@ -1,0 +1,9 @@
+identifier: LantorPlanet
+$kref: '#/ckan/spacedock/4907'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+x_via: Automated SpaceDock CKAN submission

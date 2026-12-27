@@ -1,0 +1,12 @@
+identifier: SituationalAwareness
+$kref: '#/ckan/github/Rjoande/SituationalAwareness'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+tags:
+  - plugin
+  - information
+depends:
+  - name: ModuleManager
+  - name: ToolbarController
+suggests:
+  - name: EnvironmentalVisualEnhancements

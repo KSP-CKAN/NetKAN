@@ -1,0 +1,13 @@
+identifier: PhoenixIndustriesAres
+$kref: '#/ckan/spacedock/388'
+license: CC-BY-NC-SA-4.0
+tags:
+  - parts
+depends:
+  - name: PhoenixIndustriesFlags
+recommends:
+  - name: KIS
+install:
+  - find: CTN
+    install_to: GameData
+    filter: Flags

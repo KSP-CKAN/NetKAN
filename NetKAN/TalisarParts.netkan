@@ -1,0 +1,19 @@
+identifier: TalisarParts
+name: Talisar Parts
+abstract: Update of Talisar's Spherical and Toroidal Tanks pack
+author:
+  - Talisar
+  - Olympic1
+  - taniwha
+$kref: '#/ckan/github/taniwha/TalisarParts'
+$vref: '#/ckan/ksp-avc'
+license:
+  - CC-BY-SA-3.0
+  - BSD-3-clause
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/index.php?/topic/116849-*
+tags:
+  - parts
+  - plugin
+suggests:
+  - name: ModularFuelTanks

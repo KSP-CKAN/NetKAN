@@ -1,0 +1,16 @@
+identifier: SpaceSalvageContracts
+name: Space Salvage Contracts
+abstract: >-
+  Contract Configurator contracts that pay you to grab real debris in orbit with
+  a claw and bring it home.
+$kref: '#/ckan/github/celino/SpaceSalvageContracts'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - career
+depends:
+  - name: ContractConfigurator
+    min_version: v2.14.0
+install:
+  - find: SpaceSalvageContracts
+    install_to: GameData/ContractPacks

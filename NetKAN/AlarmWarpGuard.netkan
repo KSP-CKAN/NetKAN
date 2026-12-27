@@ -1,0 +1,15 @@
+identifier: AlarmWarpGuard
+name: Alarm Warp Guard
+abstract: The stock alarm clock no longer lets the time warp run through an alarm that should stop it
+author: Geny
+$kref: '#/ckan/github/genyk1p/AlarmWarpGuard'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232240-*
+tags:
+  - plugin
+  - convenience
+depends:
+  - name: Harmony2
+    min_version: 2.2.1.0
