@@ -2,13 +2,23 @@ identifier: RealisticRecovery
 $kref: '#/ckan/github/unizu4lx/RealisticRecovery'
 x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC0
 ---
 identifier: RealisticRecovery
 $kref: '#/ckan/spacedock/4958'
+x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
+license:
+  - MIT
+  - CC-BY-4.0
+  - CC0
 tags:
-  - config
   - plugin
+  - graphics
+  - sound
 install:
   - find: RecoveryFleet
     install_to: GameData
