@@ -8,4 +8,7 @@ $vref: '#/ckan/ksp-avc'
 tags:
   - config
   - plugin
+depends:
+  - name: ClickThroughBlocker
+  - name: ToolbarController
 x_via: Automated SpaceDock CKAN submission
