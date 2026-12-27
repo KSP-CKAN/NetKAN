@@ -1,0 +1,18 @@
+identifier: Billow
+$kref: '#/ckan/github/Enutcase/Billow'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+name: Billow
+abstract: Volumetric smoke, explosions, dust and water splashes. Needs KSP Retooled 1.13 on Windows with Direct3D 11
+license: MIT
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Harmony2
+recommends:
+  - name: VolumetricExplosionFX
+  - name: Firefly
+install:
+  - find: Billow
+    install_to: GameData
