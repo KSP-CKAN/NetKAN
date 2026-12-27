@@ -1,0 +1,18 @@
+identifier: AGTV909sKerbolExpansionRescalerRingifierAKERR
+$kref: '#/ckan/spacedock/4732'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+  - name: KcalbelohSystem-Textures
+suggests:
+  - name: EnvironmentalVisualEnhancements
+  - name: Scatterer
+  - name: SigmaDimensions
+install:
+  - find: ACEPKerbolAdditions
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
