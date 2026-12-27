@@ -11,6 +11,8 @@ description: >-
   Do not install the EVE or Scatterer runtimes with ReAtmo.
   Includes an offline atlas, streamed scenery, a site editor, destructible landmarks,
   weather effects and an optional local photo search tool in ReCityPhoto.
+  Quick Position includes 2,017 offline destinations and an optional ReCam
+  toolbar shortcut. Only manual online place searches send queries to Photon.
   Suppressing overlapping Mirage night lights requires a separate, matching
   Mirage shader build. This package does not install or overwrite Mirage.
   Press Alt+Y in flight. Additional map downloads can be disabled.
