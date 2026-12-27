@@ -16,7 +16,8 @@ description: >-
   live views and replays.
   ReCam can render a replay offline at up to 4K 120 fps.
   An optional high-resolution mode works with the stock screenshot key.
-  The top toolbar can be moved below the stock altimeter in UI settings.
+  Click a toolbar icon again to hide its panel. In settings, drag the
+  center triangle or use the slider to move the toolbar up or down.
   MP4 export requires a separately installed FFmpeg. The optional standalone
   export utility is available in the GitHub release archive.
 resources:
