@@ -3,7 +3,6 @@ name: Gargantua System
 abstract: >-
   Interstellar-inspired planet pack: Gargantua black hole, Miller's giant waves,
   Mann, Edmunds, Pantagruel and a pulsar.
-author: XiruTheRealBoss
 $kref: '#/ckan/github/XiruTheRealBoss/GargantuaSystem-KSP'
 $vref: '#/ckan/ksp-avc'
 license:
@@ -11,11 +10,11 @@ license:
   - CC-BY-4.0
 resources:
   homepage: https://github.com/XiruTheRealBoss/GargantuaSystem-KSP
-  repository: https://github.com/XiruTheRealBoss/GargantuaSystem-KSP
-  bugtracker: https://github.com/XiruTheRealBoss/GargantuaSystem-KSP/issues
 tags:
   - planet-pack
   - graphics
+  - config
+  - plugin
 depends:
   - name: Kopernicus
   - name: ModuleManager
@@ -26,7 +25,10 @@ depends:
   - name: ParallaxContinued
   - name: ParallaxContinued-Terrain-Textures
   - name: ParallaxContinued-Scatter-Textures
+suggests:
   - name: SigmaReplacements-SkyBox
+  - name: Firefly
+  - name: KerbalKonstructs
 install:
   - find: GargantuaSystem
     install_to: GameData
