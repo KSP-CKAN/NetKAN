@@ -1,9 +1,39 @@
 identifier: ReAtmo
-$kref: '#/ckan/github/MangoTechKSP/ReAtmo'
----
-identifier: ReAtmo
-$kref: '#/ckan/spacedock/5014'
+$kref: '#/ckan/github/MangoTechKSP/ReAtmo/asset_match/^ReAtmo-[0-9.]+\.zip$'
+name: ReAtmo
+author: MangoTechKSP
+abstract: Atmosphere, oceans, volumetric clouds, weather and flight optics for stock KSP and RSS.
+license: AGPL-3.0
+ksp_version_min: 1.12.0
+ksp_version_max: 1.12.5
+description: >-
+  Includes 16K vector cloud charts for Kerbin, Laythe and RSS Earth, with
+  drifting high clouds, seasonal snow, local inland ice and storm-dependent lightning.
+  Aircraft can leave wing vortices and jet contrails and cast shadows on nearby clouds.
+  Use F7 in flight to adjust reentry effects and the spark temperature threshold.
+  Firefly and Emberwake take priority over ReAtmo entry effects.
+  Requires KSP Community Fixes. Incompatible with Scatterer and Environmental
+  Visual Enhancements (EVE and EVE Redux), including Blackrack's Volumetric
+  Clouds when using those runtimes.
+  Do not run a second cloud renderer such as Low End Volumetric Clouds or JebRaymarch
+  alongside ReAtmo clouds. TUFX is partially compatible. From 1.4.1 FAR takes
+  priority for aerodynamics.
+  See the compatibility table before combining weather and visual mods.
+resources:
+  homepage: https://github.com/MangoTechKSP/ReAtmo#compatibility
+  repository: https://github.com/MangoTechKSP/ReAtmo
+  bugtracker: https://github.com/MangoTechKSP/ReAtmo/issues
 tags:
   - config
+  - graphics
   - plugin
-x_via: Automated SpaceDock CKAN submission
+depends:
+  - name: KSPCommunityFixes
+conflicts:
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
+recommends:
+  - name: ParallaxContinued
+install:
+  - file: GameData/ReAtmo
+    install_to: GameData
