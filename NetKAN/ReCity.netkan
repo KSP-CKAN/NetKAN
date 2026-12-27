@@ -12,10 +12,11 @@ description: >-
   Includes an offline atlas, streamed scenery, a site editor,
   destructible landmarks, weather effects and an optional local photo
   search tool in ReCityPhoto.
-  Quick Position includes 2,017 offline destinations and an optional ReCam
-  toolbar shortcut. Only manual online place searches send queries to Photon.
-  Suppressing overlapping Mirage night lights requires a separate, matching
-  Mirage shader build. This package does not install or overwrite Mirage.
+  Quick Position verifies arrival at the target and includes 2,017 offline
+  destinations. Click the optional ReCam pin to show or hide the panel.
+  Only manual online place searches send queries to Photon.
+  A separate compatible Mirage shader suppresses overlapping terrain lights
+  within 500 m of buildings. ReCity leaves ReCam and Mirage files untouched.
   Press Alt+Y in flight. Additional map downloads can be disabled.
 resources:
   homepage: https://github.com/MangoTechKSP/ReCity
