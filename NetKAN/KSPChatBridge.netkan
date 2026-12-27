@@ -1,5 +1,6 @@
 identifier: KSPChatBridge
 $kref: '#/ckan/github/zernon916/KSPChatBridge'
+x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 name: AICS - AI Control System
 abstract: >-
@@ -10,6 +11,7 @@ tags:
   - plugin
   - control
   - information
+  - first-person
 depends:
   - name: ModuleManager
 recommends:
@@ -17,3 +19,8 @@ recommends:
 suggests:
   - name: SCANsat
   - name: RasterPropMonitor
+---
+identifier: KSPChatBridge
+$kref: '#/ckan/spacedock/4655'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
