@@ -2,6 +2,8 @@ identifier: FirstPersonEVA
 $kref: '#/ckan/spacedock/4727'
 tags:
   - plugin
+  - crewed
+  - first-person
 conflicts:
   - name: ThroughTheEyesOfaKerbal
 suggests:
