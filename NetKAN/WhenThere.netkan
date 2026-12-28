@@ -1,0 +1,12 @@
+identifier: WhenThere
+name: When There
+abstract: Point at any orbit line on the map and see when the ship or the planet will be there; put the map camera at any place of an orbit
+author: Geny
+$kref: '#/ckan/github/genyk1p/WhenThere'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232435-*
+tags:
+  - plugin
+  - information
