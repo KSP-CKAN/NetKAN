@@ -1,0 +1,15 @@
+identifier: KXPropulsion
+$kref: '#/ckan/github/xeliohuh/KX-Propulsion'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: KXPropulsion
+$kref: '#/ckan/spacedock/5063'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: Waterfall
+x_via: Automated SpaceDock CKAN submission
