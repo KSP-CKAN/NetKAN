@@ -1,0 +1,23 @@
+identifier: KerbalFlightDirector
+name: Kerbal Flight Director
+abstract: Mission Control on any screen. Live flight data in a browser window, on a second monitor, tablet or phone. Served by Telemachus Reborn.
+author: OrbitOpah
+$kref: '#/ckan/github/OrbitOpah/KerbalFlightDirector'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
+license: restricted
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232427-112x-kerbal-flight-director-kfd-mission-control-on-any-screen/
+tags:
+  - plugin
+  - information
+  - app
+depends:
+  - name: TelemachusReborn
+    min_version: 1.12.0
+install:
+  - file: GameData/KerbalFlightDirector
+    install_to: GameData
+  - file: GameData/Telemachus/Plugins/PluginData/Telemachus/kfd
+    install_to: GameData/Telemachus/Plugins/PluginData/Telemachus
+    
