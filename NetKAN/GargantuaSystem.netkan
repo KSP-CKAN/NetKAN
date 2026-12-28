@@ -29,7 +29,3 @@ suggests:
   - name: SigmaReplacements-SkyBox
   - name: Firefly
   - name: KerbalKonstructs
-install:
-  - find: GargantuaSystem
-    install_to: GameData
-    filter: Cache

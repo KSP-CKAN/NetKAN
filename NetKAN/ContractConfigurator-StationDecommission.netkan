@@ -1,4 +1,3 @@
-spec_version: v1.4
 identifier: ContractConfigurator-StationDecommission
 name: 'Contract Pack: Station Decommission'
 abstract: >-
@@ -7,13 +6,8 @@ abstract: >-
 author: Rjoande
 $kref: '#/ckan/github/Rjoande/ContractPack-StationDecommission'
 $vref: '#/ckan/ksp-avc'
-x_netkan_version_edit: '^[vV]?(?<version>.+)$'
-x_netkan_github:
-  prereleases: false
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
 license: MIT
-resources:
-  repository: https://github.com/Rjoande/ContractPack-StationDecommission
-  homepage: https://forum.kerbalspaceprogram.com/topic/232360-*
 tags:
   - config
   - career

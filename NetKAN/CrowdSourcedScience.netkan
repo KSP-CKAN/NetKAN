@@ -1,4 +1,5 @@
-{
-    "identifier"   : "CrowdSourcedScience",
-    "$kref"        : "#/ckan/netkan/https://raw.githubusercontent.com/DuoDex/CrowdSourcedScience/master/CrowdSourcedScience.netkan"
-}
+identifier: CrowdSourcedScience
+$kref: >-
+  #/ckan/netkan/https://raw.githubusercontent.com/DuoDex/CrowdSourcedScience/master/CrowdSourcedScience.netkan
+tags:
+  - science
