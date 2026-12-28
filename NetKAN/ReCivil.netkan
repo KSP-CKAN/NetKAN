@@ -1,0 +1,41 @@
+identifier: ReCivil
+$kref: '#/ckan/github/MangoTechKSP/ReCivil/asset_match/^ReCivil-Sol-[0-9]+\.[0-9]+\.[0-9]+(?:-beta\.[0-9]+)?\.zip$'
+name: ReCivil
+author: MangoTechKSP
+abstract: Real-world cities and landmarks for full-scale Sol Earth with ReAtmo.
+license: AGPL-3.0
+ksp_version: 1.12.5
+description: >-
+  Requires full-scale Sol Earth, Sol-Configs, ReAtmo and their compatible
+  dependencies. Read the installation guide before installing. The
+  Sol-Visuals dependency in the RSS-Reborn index requires EVE and Scatterer,
+  both incompatible with ReAtmo. Includes all cities and offline scenery in
+  one package for Windows, Linux and macOS. Online imagery and the native
+  file chooser require Windows. Airport and rocket launch sites start
+  disabled. Enable them separately in the ReCivil menu. Airborne planes can
+  trigger non-contact scenery damage in Japan when damage is enabled. Back
+  up custom placements before upgrading.
+resources:
+  homepage: https://github.com/MangoTechKSP/ReCivil
+  repository: https://github.com/MangoTechKSP/ReCivil
+  manual: https://github.com/MangoTechKSP/ReCivil#installation
+  bugtracker: https://github.com/MangoTechKSP/ReCivil/issues
+tags:
+  - graphics
+  - plugin
+depends:
+  - name: Sol-Configs
+  - name: ReAtmo
+  - name: ModuleManager
+  - name: Harmony2
+  - name: Kopernicus
+    min_version: '2:release-1.12.1-242'
+suggests:
+  - name: ParallaxContinued
+    min_version: '1.0.3'
+conflicts:
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
+install:
+  - file: GameData/ReCivil
+    install_to: GameData
