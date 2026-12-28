@@ -3,7 +3,7 @@ name: Simple Planet Editor
 abstract: >-
   Create and edit planets, moons, orbits, rings, atmospheres and science
   in-game, and paint terrain with a brush. Saves Kopernicus configs.
-$kref: '#/ckan/github/meduciilia/SimplePlanetEditor/asset_match/SimplePlanetEditor-.*\.zip'
+$kref: '#/ckan/github/meduciilia/SimplePlanetEditor
 $vref: '#/ckan/ksp-avc'
 x_netkan_override:
   - version: <v1.0
