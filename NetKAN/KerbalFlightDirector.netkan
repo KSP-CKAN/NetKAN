@@ -20,4 +20,3 @@ install:
     install_to: GameData
   - file: GameData/Telemachus/Plugins/PluginData/Telemachus/kfd
     install_to: GameData/Telemachus/Plugins/PluginData/Telemachus
-    
