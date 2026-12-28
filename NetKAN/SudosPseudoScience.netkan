@@ -1,0 +1,13 @@
+identifier: SudosPseudoScience
+name: Sudo's Pseudo Science
+abstract: Runs science experiments automatically
+$kref: '#/ckan/github/sudokek/SudosPseudoScience'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - science
+  - convenience
+resources:
+  homepage: https://www.curseforge.com/kerbal/ksp-mods/sps
+depends:
+  - name: ToolbarController

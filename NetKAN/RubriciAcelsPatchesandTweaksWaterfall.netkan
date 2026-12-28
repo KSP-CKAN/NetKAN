@@ -1,0 +1,19 @@
+identifier: RubriciAcelsPatchesandTweaksWaterfall
+$kref: '#/ckan/spacedock/4771'
+tags:
+  - config
+  - graphics
+depends:
+  - name: ModuleManager
+  - name: Waterfall
+  - name: RestockWaterfallExpansion
+  - name: AvalanchePlumes
+suggests:
+  - name: BetterRCS
+  - name: KerbalAtomics
+  - name: NearFutureLaunchVehicles
+  - name: NearFutureSpacecraft
+install:
+  - find: AcelTweaks/Waterfall
+    install_to: GameData/AcelTweaks
+x_via: Automated SpaceDock CKAN submission

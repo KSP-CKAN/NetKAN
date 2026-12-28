@@ -1,0 +1,11 @@
+identifier: DrelooSystem
+$kref: '#/ckan/spacedock/4755'
+license: CC-BY-SA-4.0
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+x_via: Automated SpaceDock CKAN submission

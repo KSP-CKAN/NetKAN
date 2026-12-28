@@ -1,0 +1,12 @@
+identifier: BodyFinder
+name: Body Finder
+abstract: Search and browse every celestial body from the Tracking Station, with a star > planet > moon tree that keeps planet-pack star systems separate.
+$kref: '#/ckan/github/bernardoolivaaquino/BodyFinder'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://github.com/bernardoolivaaquino/BodyFinder
+tags:
+  - plugin
+  - information
+  - convenience

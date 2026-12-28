@@ -1,0 +1,15 @@
+identifier: StarshipPEZ
+$kref: '#/ckan/spacedock/4712'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+  - plugin
+  - comms
+  - uncrewed
+depends:
+  - name: ModuleManager
+recommends:
+  - name: StarshipExpansionProject
+suggests:
+  - name: Resurfaced
+x_via: Automated SpaceDock CKAN submission
