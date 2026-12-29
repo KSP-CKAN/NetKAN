@@ -1,0 +1,12 @@
+identifier: ProceduralParachutesReduxPPR
+$kref: '#/ckan/github/astraspac2/procedural-parachutes-redux'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: ProceduralParachutesReduxPPR
+$kref: '#/ckan/spacedock/5068'
+tags:
+  - plugin
+install:
+  - find: ProceduralParachutesRedux
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
