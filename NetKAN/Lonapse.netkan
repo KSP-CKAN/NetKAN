@@ -1,7 +1,5 @@
 identifier: Lonapse
-$kref: '#/ckan/github/D3rpyy/KSP-Lonapse/asset_match/^Lonapse-[0-9.]+\.zip$'
-x_netkan_github:
-  prereleases: false
+$kref: '#/ckan/github/D3rpyy/KSP-Lonapse'
 x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: Lonapse
@@ -11,6 +9,7 @@ license:
   - MIT
   - CC-BY-4.0
   - GPL-3.0
+  - open-source
 tags:
   - plugin
   - sound
