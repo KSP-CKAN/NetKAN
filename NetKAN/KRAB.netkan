@@ -3,6 +3,7 @@ name: KRAB-9000
 $kref: '#/ckan/github/Rjoande/KRAB'
 $vref: '#/ckan/ksp-avc'
 x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+license: CC-BY-NC-ND-4.0
 tags:
   - plugin
   - parts
