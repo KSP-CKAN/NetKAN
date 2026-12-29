@@ -1,0 +1,21 @@
+identifier: ProjectStarCraft
+$kref: '#/ckan/github/spaceedavzz/Project-StarCraft'
+$vref: '#/ckan/ksp-avc'
+---
+identifier: ProjectStarCraft
+$kref: '#/ckan/spacedock/4874'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - crewed
+  - first-person
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: Waterfall
+install:
+  - find: KAESA
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
