@@ -1,0 +1,12 @@
+identifier: BetterKerbin
+$kref: '#/ckan/spacedock/5073'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - career
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: ContractConfigurator
+x_via: Automated SpaceDock CKAN submission
