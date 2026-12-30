@@ -1,5 +1,5 @@
 identifier: KerbNavigator
-name: Kerb Navigator
+name: Kerb.Navigator
 $kref: '#/ckan/github/SergiuszPi/KerbNavigator'
 $vref: '#/ckan/ksp-avc'
 x_netkan_version_edit: ^v?(?<version>.+)$
