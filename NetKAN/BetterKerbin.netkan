@@ -8,5 +8,13 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
+  - name: ParallaxContinued
+recommends:
   - name: ContractConfigurator
+  - name: BurstPQS
+  - name: Scatterer
+  - name: Deferred
+  - name: TUFX
+  - name: SCANsat
+  - name: WaypointManager
 x_via: Automated SpaceDock CKAN submission
