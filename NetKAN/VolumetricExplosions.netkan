@@ -7,8 +7,11 @@ identifier: VolumetricExplosions
 $kref: '#/ckan/spacedock/4669'
 $vref: '#/ckan/ksp-avc'
 tags:
-  - config
   - plugin
-depends:
-  - name: ModuleManager
+  - graphics
+suggests:
+  - name: Keystone
+supports:
+  - name: BDArmoryForRunwayProject
+  - name: RealBattery
 x_via: Automated SpaceDock CKAN submission
