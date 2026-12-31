@@ -1,0 +1,16 @@
+identifier: KSP-MCP
+$kref: '#/ckan/github/RogerPerowne/KSP-MCP'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: MIT
+tags:
+  - plugin
+  - control
+  - information
+depends:
+  - name: kRPC
+    version: v0.5.4
+  - name: Harmony2
+install:
+  - find: KspMcpBridge
+    install_to: GameData
