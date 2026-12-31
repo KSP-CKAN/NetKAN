@@ -1,9 +1,5 @@
 identifier: ContractConfigurator-PlanesWithPurposes
-$kref: '#/ckan/github/TudorAerospace/PWP'
-x_netkan_version_edit:
-  find: ^v
-  replace: ''
-  strict: false
+$kref: '#/ckan/github/Soytu611/PWP/version_from_asset/^PWP\.(?<version>[0-9.]+)\.zip$'
 ---
 identifier: ContractConfigurator-PlanesWithPurposes
 $kref: '#/ckan/spacedock/2601'
