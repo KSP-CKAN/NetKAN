@@ -1,0 +1,14 @@
+identifier: VolumetricExplosions
+$kref: '#/ckan/github/IshiakiZ/ksp-volumetric-explosions'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: VolumetricExplosions
+$kref: '#/ckan/spacedock/4669'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
