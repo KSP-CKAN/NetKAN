@@ -1,0 +1,11 @@
+identifier: RocketSmoke
+$kref: '#/ckan/github/IshiakiZ/ksp-rocket-smoke'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: RocketSmoke
+$kref: '#/ckan/spacedock/4681'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
