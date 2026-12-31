@@ -1,0 +1,20 @@
+identifier: RealisticScience
+name: RealisticScience
+abstract: Run timed experiments, store samples and transmit science data across missions.
+author: SlamperBOOM
+license: MIT
+$kref: '#/ckan/github/SlamperBOOM/RealisticScience'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: '^[vV]?(?<version>.+)$'
+resources:
+  homepage: https://github.com/SlamperBOOM/RealisticScience
+tags:
+  - plugin
+  - science
+depends:
+  - name: ModuleManager
+recommends:
+  - name: BackgroundResourceProcessing
+install:
+  - find: RealisticScience
+    install_to: GameData
