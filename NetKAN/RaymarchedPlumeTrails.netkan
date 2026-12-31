@@ -1,6 +1,12 @@
 identifier: RaymarchedPlumeTrails
-$kref: '#/ckan/spacedock/4618'
+$kref: '#/ckan/github/deltaspacesystems-ksp/raymarched-plume-trails'
 $vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license: GPL-3.0
+x_netkan_override:
+  - version: '<3.0.0'
+    override:
+      license: CC-BY-NC-SA-4.0
 tags:
   - plugin
   - graphics
