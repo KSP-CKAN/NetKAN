@@ -1,0 +1,16 @@
+identifier: Keystone
+$kref: '#/ckan/github/IshiakiZ/ksp-keystone'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: Keystone
+$kref: '#/ckan/spacedock/4665'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - library
+  - convenience
+suggests:
+  - name: Harmony2
+  - name: TUFX
+x_via: Automated SpaceDock CKAN submission
