@@ -1,0 +1,17 @@
+identifier: VolumetricExplosions
+$kref: '#/ckan/github/IshiakiZ/ksp-volumetric-explosions'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: VolumetricExplosions
+$kref: '#/ckan/spacedock/4669'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - graphics
+suggests:
+  - name: Keystone
+supports:
+  - name: BDArmoryForRunwayProject
+  - name: RealBattery
+x_via: Automated SpaceDock CKAN submission
