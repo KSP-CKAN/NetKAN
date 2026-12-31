@@ -4,6 +4,7 @@ tags:
   - parts
 depends:
   - name: B9PartSwitch
+  - name: ConformalDecals
 install:
   - find: DecorationDecal
     install_to: GameData
