@@ -1,5 +1,5 @@
 identifier: GroundBlastFx
-$kref: '#/ckan/github/warnix91/Volumetric-Ground-FX'
+$kref: '#/ckan/github/warnix91/Volumetric-Ground-FX/asset_match/^(?!.*source).*\.zip$'
 x_netkan_version_edit: ^v?(?<version>.+)$
 $vref: '#/ckan/ksp-avc'
 ---
