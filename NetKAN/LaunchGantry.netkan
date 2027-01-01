@@ -4,4 +4,7 @@ $vref: '#/ckan/ksp-avc'
 tags:
   - parts
   - plugin
+install:
+  - find: GameData/LaunchGantry
+    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
