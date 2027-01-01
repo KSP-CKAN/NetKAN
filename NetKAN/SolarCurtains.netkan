@@ -1,0 +1,14 @@
+identifier: SolarCurtains
+$kref: '#/ckan/github/rbeap/SolarCurtains'
+$vref: '#/ckan/ksp-avc'
+---
+identifier: SolarCurtains
+$kref: '#/ckan/spacedock/5062'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+  - graphics
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
