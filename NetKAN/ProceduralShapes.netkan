@@ -4,9 +4,15 @@ x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: ProceduralShapes
 $kref: '#/ckan/spacedock/5084'
+license:
+  - Unlicense
+  - CC-BY-SA-3.0
 tags:
   - parts
   - plugin
+  - editor
 depends:
   - name: ModuleManager
+suggests:
+  - name: TexturesUnlimited
 x_via: Automated SpaceDock CKAN submission
