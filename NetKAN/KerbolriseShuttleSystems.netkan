@@ -1,0 +1,13 @@
+identifier: KerbolriseShuttleSystems
+$kref: '#/ckan/spacedock/5087'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - first-person
+  - graphics
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: Waterfall
+x_via: Automated SpaceDock CKAN submission
