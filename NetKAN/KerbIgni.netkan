@@ -1,0 +1,20 @@
+identifier: KerbIgni
+name: Kerb.Igni
+$kref: '#/ckan/github/SergiuszPi/KerbIgni'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - planet-pack
+  - plugin
+depends:
+  - name: Kopernicus
+  - name: ModuleManager
+  - name: Harmony2
+  - name: Deferred
+  - name: Scatterer
+recommends:
+  - name: KerbNavigator
+suggests:
+  - name: BreakingGround-DLC
+resources:
+  homepage: https://sergiuszpi.github.io/KerbIgni/
