@@ -1,5 +1,6 @@
 identifier: SaturnVAS506Apollo11
 $kref: '#/ckan/spacedock/5064'
+license: restricted
 tags:
   - crewed
   - first-person
@@ -8,21 +9,8 @@ tags:
 depends:
   - name: ModuleManager
 install:
-  - find: ''
+  - find_regexp: GameData/*AS506*
     install_to: GameData
-    filter_regexp: \.craft$
-  - file: Ships/VAB/AS-506 Apollo 11 FAR.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS-506 Apollo 11 ML-1 RSS FAR.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS-506 Apollo 11 ML-1 RSS.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS-506 Apollo 11 ML-1 Stock.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS-506 Apollo 11.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS506 CSM 052.craft
-    install_to: Ships/VAB
-  - file: Ships/VAB/AS506 Eagle LM 055.craft
-    install_to: Ships/VAB
+  - file: Ships
+    install_to: Ships
 x_via: Automated SpaceDock CKAN submission
