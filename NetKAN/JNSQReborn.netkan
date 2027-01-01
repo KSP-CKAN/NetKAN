@@ -11,7 +11,15 @@ depends:
   - name: KerbalKonstructs
   - name: ContractConfigurator
   - name: VertexMitchellNetravaliHeightMap
+  - name: JNSQ
+  - name: ParallaxContinued
+  - name: Deferred
+  - name: TundraSpaceCenter
+  - name: Scatterer-config
+recommends:
+  - name: EnvironmentalVisualEnhancements
+  - name: Scatterer
 install:
-  - find: ''
+  - find: JNSQ-Reborn
     install_to: GameData
 x_via: Automated SpaceDock CKAN submission
