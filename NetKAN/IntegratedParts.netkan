@@ -2,9 +2,8 @@ identifier: IntegratedParts
 $kref: '#/ckan/spacedock/5056'
 $vref: '#/ckan/ksp-avc'
 tags:
-  - crewed
-  - first-person
-  - parts
+  - config
+  - plugin
 depends:
   - name: ModuleManager
 x_via: Automated SpaceDock CKAN submission
