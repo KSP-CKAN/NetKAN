@@ -1,0 +1,17 @@
+identifier: RocketSmoke
+$kref: '#/ckan/github/IshiakiZ/ksp-rocket-smoke'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: RocketSmoke
+$kref: '#/ckan/spacedock/4681'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.11.0
+  - name: VolumetricExplosions
+    min_version: 0.15.0
+x_via: Automated SpaceDock CKAN submission
