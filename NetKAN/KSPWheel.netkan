@@ -1,12 +1,19 @@
 identifier: KSPWheel
-$kref: '#/ckan/github/shadowmage45/KSPWheel'
-$vref: '#/ckan/ksp-avc'
+$kref: '#/ckan/github/awcsorensen/KSPWheel/asset_match/^KSPWheel-[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+\.zip$'
+$vref: '#/ckan/ksp-avc/GameData/KSPWheel/KSPWheel.version'
+x_netkan_epoch: 1
+name: KSP Wheel
+author:
+  - shadowmage45
+  - awcsorensen
 license: GPL-3.0
 resources:
-  homepage: https://forum.kerbalspaceprogram.com/index.php?/topic/152782-*
+  homepage: https://forum.kerbalspaceprogram.com/topic/232470-112x-kspwheel-continued-wheel-physics-landing-gear-api/
 tags:
   - plugin
   - library
+depends:
+  - name: Harmony2
 install:
   - install_to: GameData
     find: KSPWheel
