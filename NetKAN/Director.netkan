@@ -1,8 +1,6 @@
 identifier: Director
 $kref: '#/ckan/spacedock/4986'
 x_netkan_version_edit: ^v?(?<version>.+)$
-resources:
-  repository: https://github.com/AestheticVoid/Director
 tags:
   - config
   - planet-pack
