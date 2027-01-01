@@ -1,0 +1,19 @@
+identifier: EngineFlames
+$kref: '#/ckan/github/IshiakiZ/ksp-engine-flames'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: EngineFlames
+$kref: '#/ckan/spacedock/4680'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.14.0
+  - name: VolumetricExplosions
+    min_version: 0.15.0
+suggests:
+  - name: RocketSmoke
+x_via: Automated SpaceDock CKAN submission
