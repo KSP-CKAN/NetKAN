@@ -2,9 +2,8 @@ identifier: VolumetricPlasma
 $kref: '#/ckan/spacedock/5071'
 $vref: '#/ckan/ksp-avc'
 tags:
-  - config
   - plugin
   - graphics
-depends:
-  - name: ModuleManager
+suggests:
+  - name: StarshipExpansionProject
 x_via: Automated SpaceDock CKAN submission
