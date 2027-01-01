@@ -1,0 +1,12 @@
+identifier: Kerbonauts100kerbinmod
+$kref: '#/ckan/spacedock/5082'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: morekerbins
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
