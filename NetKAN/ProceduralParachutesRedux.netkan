@@ -1,0 +1,10 @@
+identifier: ProceduralParachutesRedux
+$kref: '#/ckan/github/astraspac2/procedural-parachutes-redux'
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
+---
+identifier: ProceduralParachutesRedux
+$kref: '#/ckan/spacedock/5068'
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
