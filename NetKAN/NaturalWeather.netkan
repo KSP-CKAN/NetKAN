@@ -1,0 +1,22 @@
+identifier: NaturalWeather
+$kref: '#/ckan/github/IshiakiZ/ksp-natural-weather'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: NaturalWeather
+$kref: '#/ckan/spacedock/4683'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - physics
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.16.0
+recommends:
+  - name: Harmony2
+suggests:
+  - name: NaturalLight
+  - name: NaturalOcean
+  - name: VolumetricExplosions
+x_via: Automated SpaceDock CKAN submission
