@@ -4,10 +4,8 @@ $vref: '#/ckan/ksp-avc'
 ---
 identifier: ClickThroughBlockerSimplified
 name: Click-through Blocker Simplified
-author: Halban
 $kref: '#/ckan/spacedock/4980'
 $vref: '#/ckan/ksp-avc'
-license: LGPL-3.0
 tags:
   - plugin
 provides:
