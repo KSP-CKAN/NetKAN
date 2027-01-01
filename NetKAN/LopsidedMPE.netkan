@@ -1,0 +1,8 @@
+identifier: LopsidedMPE
+$kref: '#/ckan/spacedock/5091'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
