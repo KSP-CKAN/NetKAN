@@ -1,0 +1,20 @@
+identifier: RaymarchedPlumeTrails
+$kref: '#/ckan/github/deltaspacesystems-ksp/raymarched-plume-trails'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^[vV]?(?<version>.+)$
+license: GPL-3.0
+x_netkan_override:
+  - version: '<3.0.0'
+    override:
+      license: CC-BY-NC-SA-4.0
+tags:
+  - plugin
+  - graphics
+recommends:
+  - name: ModuleManager
+  - name: VolumetricExplosionFX
+suggests:
+  - name: Waterfall
+  - name: AvalanchePlumes
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
