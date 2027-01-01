@@ -1,10 +1,9 @@
 identifier: VaporLib
-$kref: '#/ckan/github/spaceedavzz/VaporLib'
-$vref: '#/ckan/ksp-avc'
----
-identifier: VaporLib
 $kref: '#/ckan/spacedock/5043'
 $vref: '#/ckan/ksp-avc'
+license: restricted
 tags:
   - plugin
+  - library
+  - graphics
 x_via: Automated SpaceDock CKAN submission
