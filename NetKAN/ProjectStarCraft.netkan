@@ -1,20 +1,35 @@
 identifier: ProjectStarCraft
-$kref: '#/ckan/github/spaceedavzz/Project-StarCraft'
+$kref: '#/ckan/github/spaceedavzz/Project-StarCraft/asset_match/^ProjectStarCraft-.*\.zip$'
 $vref: '#/ckan/ksp-avc'
 ---
 identifier: ProjectStarCraft
 $kref: '#/ckan/spacedock/4874'
 $vref: '#/ckan/ksp-avc'
+license:
+  - CC-BY-NC-SA-4.0
+  - MIT
 tags:
   - crewed
-  - first-person
-  - graphics
   - parts
   - plugin
 depends:
   - name: ModuleManager
   - name: B9PartSwitch
+  - name: Harmony2
+  - name: CommunityResourcePack
+  - name: CryoTanks
   - name: Waterfall
+recommends:
+  - name: TexturesUnlimited
+  - name: ASETProps
+  - name: RasterPropMonitor
+suggests:
+  - name: FreeIva
+  - name: HullcamVDSContinued
+  - name: kOS
+  - name: VABOrganizer
+  - name: CommunityCategoryKit
+  - name: Firefly
 install:
   - find: KAESA
     install_to: GameData
