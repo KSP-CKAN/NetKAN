@@ -6,4 +6,6 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
+suggests:
+  - name: ParallaxContinued
 x_via: Automated SpaceDock CKAN submission
