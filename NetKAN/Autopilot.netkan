@@ -1,0 +1,12 @@
+identifier: Autopilot
+$kref: '#/ckan/github/IshiakiZ/ksp-autopilot'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: Autopilot
+$kref: '#/ckan/spacedock/5076'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - parts
+  - plugin
+x_via: Automated SpaceDock CKAN submission
