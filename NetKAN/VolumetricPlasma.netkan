@@ -4,9 +4,7 @@ $vref: '#/ckan/ksp-avc'
 tags:
   - config
   - plugin
+  - graphics
 depends:
   - name: ModuleManager
-install:
-  - find: ''
-    install_to: GameData
 x_via: Automated SpaceDock CKAN submission
