@@ -1,0 +1,11 @@
+identifier: NaturalLight
+$kref: '#/ckan/github/IshiakiZ/ksp-natural-light'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: NaturalLight
+$kref: '#/ckan/spacedock/4674'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
