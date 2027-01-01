@@ -1,0 +1,11 @@
+identifier: NaturalOcean
+$kref: '#/ckan/github/IshiakiZ/ksp-natural-ocean'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: NaturalOcean
+$kref: '#/ckan/spacedock/4684'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
