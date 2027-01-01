@@ -13,8 +13,11 @@ tags:
   - science
 depends:
   - name: ModuleManager
+  - name: Harmony2
 recommends:
   - name: BackgroundResourceProcessing
+conflicts:
+  - name: Kerbalism
 install:
   - find: RealisticScience
     install_to: GameData
