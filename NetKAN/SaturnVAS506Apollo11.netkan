@@ -6,10 +6,14 @@ tags:
   - first-person
   - parts
   - plugin
-depends:
+recommends:
   - name: ModuleManager
+suggests:
+  - name: FerramAerospaceResearchContinued
+  - name: RealHeat
+  - name: RealSolarSystem
 install:
-  - find_regexp: GameData/*AS506*
+  - find_regexp: ^GameData/[^/]*AS506
     install_to: GameData
   - file: Ships
     install_to: Ships
