@@ -1,0 +1,12 @@
+identifier: ProceduralShapes
+$kref: '#/ckan/github/john-frum/ProceduralShapes'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: ProceduralShapes
+$kref: '#/ckan/spacedock/5084'
+tags:
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
