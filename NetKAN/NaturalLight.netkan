@@ -8,4 +8,12 @@ $kref: '#/ckan/spacedock/4674'
 $vref: '#/ckan/ksp-avc'
 tags:
   - plugin
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.16.0
+suggests:
+  - name: TUFX
+conflicts:
+  - name: PlanetShine
 x_via: Automated SpaceDock CKAN submission
