@@ -1,0 +1,17 @@
+identifier: NaturalOcean
+$kref: '#/ckan/github/IshiakiZ/ksp-natural-ocean'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: NaturalOcean
+$kref: '#/ckan/spacedock/4684'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.14.0
+suggests:
+  - name: NaturalWeather
+x_via: Automated SpaceDock CKAN submission
