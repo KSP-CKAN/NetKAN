@@ -7,8 +7,7 @@ tags:
 depends:
   - name: ModuleManager
   - name: Kopernicus
-  - name: VertexMitchellNetravaliHeightMap
-  - name: VertexHeightOblateAdvanced
+  - name: KopernicusExpansionContinueder
 install:
   - find: Oseuq
     install_to: GameData
