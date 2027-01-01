@@ -1,0 +1,17 @@
+identifier: Director
+$kref: '#/ckan/spacedock/4986'
+x_netkan_version_edit: ^v?(?<version>.+)$
+tags:
+  - config
+  - planet-pack
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: Harmony2
+  - name: Singularity
+recommends:
+  - name: Scatterer
+supports:
+  - name: Deferred
+x_via: Automated SpaceDock CKAN submission
