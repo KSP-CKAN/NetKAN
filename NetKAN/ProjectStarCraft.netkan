@@ -20,6 +20,7 @@ depends:
   - name: CryoTanks
   - name: Waterfall
 recommends:
+  - name: VaporLib
   - name: TexturesUnlimited
   - name: ASETProps
   - name: RasterPropMonitor
