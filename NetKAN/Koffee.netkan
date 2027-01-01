@@ -4,16 +4,29 @@ x_netkan_version_edit: ^v?(?<version>.+)$
 ---
 identifier: Koffee
 $kref: '#/ckan/spacedock/4819'
+license:
+  - MIT
+  - CC-BY-NC-4.0
 tags:
   - career
   - crewed
   - first-person
   - parts
   - plugin
+  - science
   - tech-tree
 depends:
   - name: ModuleManager
+  - name: Harmony2
+suggests:
+  - name: BackgroundResourceProcessing
   - name: ContractConfigurator
+  - name: DynamicBatteryStorage
+  - name: Lonapse
+  - name: NearFutureElectrical
+  - name: RealChute
+  - name: StationPartsExpansionRedux
+  - name: SystemHeat
 install:
   - find: ShoAerospace
     install_to: GameData
