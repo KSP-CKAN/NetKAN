@@ -1,8 +1,12 @@
 identifier: LopsidedMPE
 $kref: '#/ckan/spacedock/5091'
 $vref: '#/ckan/ksp-avc'
+release_status: testing
 tags:
   - config
+  - physics
 depends:
   - name: ModuleManager
+  - name: Lopsided
+  - name: MinorPlanetsExpansion
 x_via: Automated SpaceDock CKAN submission
