@@ -9,11 +9,14 @@ license:
   - MIT
   - CC-BY-4.0
   - GPL-3.0
+  - open-source
 tags:
   - plugin
   - sound
   - crewed
 depends:
   - name: ModuleManager
+suggests:
+  - name: LonapseEnglishVoices
 conflicts:
   - name: Chatterer

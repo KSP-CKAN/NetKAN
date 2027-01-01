@@ -1,0 +1,18 @@
+identifier: LonapseEnglishVoices
+name: Lonapse - English Voices
+abstract: >-
+  English voices for Lonapse. Your kerbals and Mission Control say their lines
+  in English instead of loñapsE.
+$kref: '#/ckan/github/D3rpyy/KSP-Lonapse-EnglishVoices'
+$vref: '#/ckan/ksp-avc'
+x_netkan_version_edit: ^v?(?<version>.+)$
+license:
+  - CC-BY-4.0
+  - public-domain
+resources:
+  bugtracker: https://github.com/D3rpyy/KSP-Lonapse/issues
+tags:
+  - sound
+depends:
+  - name: Lonapse
+    min_version: 1.1.0
