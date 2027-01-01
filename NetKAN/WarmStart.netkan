@@ -1,0 +1,17 @@
+identifier: WarmStart
+$kref: '#/ckan/github/IshiakiZ/ksp-warm-start'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: WarmStart
+$kref: '#/ckan/spacedock/4668'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+  - convenience
+depends:
+  - name: Keystone
+    min_version: 0.11.0
+recommends:
+  - name: Harmony2
+x_via: Automated SpaceDock CKAN submission
