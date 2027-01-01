@@ -1,6 +1,10 @@
 identifier: LopsidedStock
 $kref: '#/ckan/spacedock/5089'
 $vref: '#/ckan/ksp-avc'
+release_status: testing
 tags:
   - config
+  - physics
+depends:
+  - name: Lopsided
 x_via: Automated SpaceDock CKAN submission
