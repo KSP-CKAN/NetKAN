@@ -1,0 +1,11 @@
+identifier: EngineFlames
+$kref: '#/ckan/github/IshiakiZ/ksp-engine-flames'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: EngineFlames
+$kref: '#/ckan/spacedock/4680'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
