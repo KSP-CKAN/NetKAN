@@ -8,4 +8,11 @@ $kref: '#/ckan/spacedock/4682'
 $vref: '#/ckan/ksp-avc'
 tags:
   - plugin
+  - physics
+  - graphics
+depends:
+  - name: Keystone
+    min_version: 0.14.0
+recommends:
+  - name: VolumetricExplosions
 x_via: Automated SpaceDock CKAN submission
