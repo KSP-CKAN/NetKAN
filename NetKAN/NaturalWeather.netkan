@@ -1,0 +1,11 @@
+identifier: NaturalWeather
+$kref: '#/ckan/github/IshiakiZ/ksp-natural-weather'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: NaturalWeather
+$kref: '#/ckan/spacedock/4683'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
