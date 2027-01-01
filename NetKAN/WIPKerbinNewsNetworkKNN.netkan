@@ -1,0 +1,9 @@
+identifier: WIPKerbinNewsNetworkKNN
+$kref: '#/ckan/spacedock/5072'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+install:
+  - find: KerbinNews
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
