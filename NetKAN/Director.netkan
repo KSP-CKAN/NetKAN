@@ -2,7 +2,6 @@ identifier: Director
 $kref: '#/ckan/spacedock/4986'
 x_netkan_version_edit: ^v?(?<version>.+)$
 resources:
-  homepage: https://forum.kerbalspaceprogram.com/topic/232368-director-mod-bug-reports-and-chatting
   repository: https://github.com/AestheticVoid/Director
 tags:
   - config
@@ -13,10 +12,6 @@ depends:
   - name: Kopernicus
   - name: Harmony2
   - name: Singularity
-  - name: VertexColorMapEmissive
-  - name: VertexMitchellNetravaliHeightMap
-  - name: KSPTextureLoader
-  - name: INSTANTIATOR
 recommends:
   - name: Scatterer
 supports:
