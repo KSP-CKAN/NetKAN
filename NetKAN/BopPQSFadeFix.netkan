@@ -1,0 +1,11 @@
+identifier: BopPQSFadeFix
+$kref: '#/ckan/spacedock/5085'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+suggests:
+  - name: ParallaxContinued
+x_via: Automated SpaceDock CKAN submission
