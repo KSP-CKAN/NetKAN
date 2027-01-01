@@ -1,0 +1,11 @@
+identifier: SmoothRunning
+$kref: '#/ckan/github/IshiakiZ/ksp-smooth-running'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: SmoothRunning
+$kref: '#/ckan/spacedock/4693'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
