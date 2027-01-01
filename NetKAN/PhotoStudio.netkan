@@ -1,0 +1,11 @@
+identifier: PhotoStudio
+$kref: '#/ckan/github/IshiakiZ/ksp-photo-studio'
+x_netkan_version_edit: ^v?(?<version>.+)$
+$vref: '#/ckan/ksp-avc'
+---
+identifier: PhotoStudio
+$kref: '#/ckan/spacedock/4676'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
