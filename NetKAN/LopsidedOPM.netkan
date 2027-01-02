@@ -1,0 +1,12 @@
+identifier: LopsidedOPM
+$kref: '#/ckan/spacedock/5090'
+$vref: '#/ckan/ksp-avc'
+release_status: testing
+tags:
+  - config
+  - physics
+depends:
+  - name: ModuleManager
+  - name: Lopsided
+  - name: OuterPlanetsMod
+x_via: Automated SpaceDock CKAN submission
