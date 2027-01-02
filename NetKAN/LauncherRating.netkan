@@ -1,0 +1,19 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "LauncherRating",
+    "name": "Launcher Rating",
+    "abstract": "Rates a launch vehicle in the VAB by the tonnes it puts on a 100 km circular orbit of the home world, and saves it as a ready launcher named by that number.",
+    "author": "Geny",
+    "license": "GPL-3.0",
+    "$kref": "#/ckan/github/genyk1p/LauncherRating",
+    "$vref": "#/ckan/ksp-avc",
+    "resources": {
+        "homepage": "https://forum.kerbalspaceprogram.com/topic/232338-112x-launcher-rating-020-rate-a-launch-vehicle-in-the-vab-by-the-tonnes-it-lifts-to-orbit-save-it-as-a-ready-launcher/",
+        "repository": "https://github.com/genyk1p/LauncherRating",
+        "bugtracker": "https://github.com/genyk1p/LauncherRating/issues"
+    },
+    "tags": [ "plugin", "editor", "information" ],
+    "install": [
+        { "find": "LauncherRating", "install_to": "GameData" }
+    ]
+}
