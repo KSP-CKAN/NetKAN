@@ -1,0 +1,16 @@
+identifier: PolykerbThenewerhomeforDres
+$kref: '#/ckan/github/TheCrabik/PolyKerb-Reupload'
+---
+identifier: PolykerbThenewerhomeforDres
+$kref: '#/ckan/spacedock/4953'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+install:
+  - find: Polykerb
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
