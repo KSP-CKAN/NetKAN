@@ -1,0 +1,7 @@
+identifier: KerbalTimesDevMode
+$kref: '#/ckan/spacedock/4761'
+tags:
+  - plugin
+depends:
+  - name: KerbalTimes
+x_via: Automated SpaceDock CKAN submission
