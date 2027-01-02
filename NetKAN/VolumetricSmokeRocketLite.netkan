@@ -1,0 +1,10 @@
+identifier: VolumetricSmokeRocketLite
+$kref: '#/ckan/spacedock/5095'
+tags:
+  - config
+  - plugin
+install:
+  - find: VolumetricSmoke
+    install_to: GameData
+    filter_regexp: \.pdb$
+x_via: Automated SpaceDock CKAN submission
