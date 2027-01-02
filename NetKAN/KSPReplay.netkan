@@ -1,0 +1,8 @@
+identifier: KSPReplay
+$kref: '#/ckan/spacedock/5034'
+tags:
+  - plugin
+install:
+  - find: KSP_Replay_v1.0
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
