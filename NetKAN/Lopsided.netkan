@@ -1,19 +1,7 @@
 identifier: Lopsided
 $kref: '#/ckan/spacedock/5088'
 $vref: '#/ckan/ksp-avc'
-release_status: testing
 tags:
+  - config
   - plugin
-  - physics
-depends:
-  - name: Harmony2
-recommends:
-  - name: LopsidedStock
-suggests:
-  - name: LopsidedOPM
-  - name: LopsidedMPE
-  - name: LopsidedSeasons
-conflicts:
-  - name: TiltEm-Continued
-  - name: RealSolarSystem
 x_via: Automated SpaceDock CKAN submission
