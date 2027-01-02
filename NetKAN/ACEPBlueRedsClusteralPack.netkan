@@ -1,0 +1,13 @@
+identifier: ACEPBlueRedsClusteralPack
+$kref: '#/ckan/spacedock/4339'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+install:
+  - find: The Blue and Reds
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
