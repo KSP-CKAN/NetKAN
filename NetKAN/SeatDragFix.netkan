@@ -1,0 +1,30 @@
+{
+    "spec_version": "v1.4",
+    "identifier": "SeatDragFix",
+    "name": "Seat Drag Fix",
+    "abstract": "Fixes seated kerbals producing aero drag even when enclosed in a closed fairing or cargo bay.",
+    "author": "Achesterane",
+    "license": "MIT",
+    "resources": {
+        "homepage": "https://github.com/Achesterane/KSP_SeatDragFix",
+        "repository": "https://github.com/Achesterane/KSP_SeatDragFix"
+    },
+    "version": "1.0.0",
+    "ksp_version_min": "1.12.0",
+    "ksp_version_max": "1.12.99",
+    "depends": [
+        { "name": "Harmony2" }
+    ],
+    "download": "https://github.com/Achesterane/KSP_SeatDragFix/releases/download/v1.0.0/SeatDragFix-1.0.0.zip",
+    "download_size": 5849,
+    "download_hash": {
+        "sha1": "5575e179d6d4c1c87cbea68cfff69f033330cd99",
+        "sha256": "9cc5160ceb267187f322133063a7dfc5f1829536ef6dfe9396f68164906c08ee"
+    },
+    "install": [
+        {
+            "file": "GameData/SeatDragFix",
+            "install_to": "GameData"
+        }
+    ]
+}
