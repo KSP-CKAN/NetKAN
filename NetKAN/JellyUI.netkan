@@ -1,0 +1,24 @@
+identifier: JellyUI
+name: Jelly UI
+abstract: "UI panels inspired by Apple's Liquid Glass, with real-time blur, refraction and highlights. Windows and Direct3D 11 only."
+author: MangoTechKSP
+$kref: '#/ckan/github/MangoTechKSP/JellyUI'
+license: AGPL-3.0
+ksp_version: 1.12.5
+description: >-
+  Adds glass backgrounds to supported KSP panels, buttons and legacy windows.
+  Use the stock app launcher to preview quality presets, tune the effect and
+  change the background orientation. Includes 12 translations. Some custom
+  controls retain their original appearance. Requires Windows x64 with Direct3D 11.
+resources:
+  manual: https://github.com/MangoTechKSP/JellyUI/blob/main/README.en.md
+  x_screenshot: https://raw.githubusercontent.com/MangoTechKSP/JellyUI/main/Preview/Settings-en.png
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Harmony2
+    min_version: 2.2.1.0
+install:
+  - file: GameData/JellyUI
+    install_to: GameData
