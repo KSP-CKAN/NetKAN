@@ -1,0 +1,12 @@
+identifier: KerbHol
+$kref: '#/ckan/spacedock/4985'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: KerbHole
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
