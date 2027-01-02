@@ -1,0 +1,12 @@
+identifier: ParallelWorlds
+$kref: '#/ckan/spacedock/4978'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: ContentPW
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
