@@ -1,0 +1,19 @@
+identifier: RFAOne
+$kref: '#/ckan/spacedock/4915'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Waterfall
+install:
+  - find: RFA_One
+    install_to: GameData
+    filter_regexp: \.craft$
+  - file: Ships/VAB/RFA One.craft
+    install_to: Ships/VAB
+  - file: Subassemblies/RFA Redshift + Fairings.craft
+    install_to: Ships/VAB
+x_via: Automated SpaceDock CKAN submission
