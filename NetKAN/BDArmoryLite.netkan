@@ -1,0 +1,21 @@
+identifier: BDArmoryLite
+$kref: '#/ckan/github/TheWaxed41/BDArmoryLite'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: BDArmoryLite
+$kref: '#/ckan/spacedock/4981'
+tags:
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: B9PartSwitch
+  - name: Waterfall
+install:
+  - find: BDArmoryLite
+    install_to: GameData
+    filter_regexp: \.craft$
+  - file: Ships/SPH/Ностра А-7.craft
+    install_to: Ships/SPH
+x_via: Automated SpaceDock CKAN submission
