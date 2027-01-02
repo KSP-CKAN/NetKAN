@@ -1,0 +1,9 @@
+identifier: ProceduralLensFlares
+$kref: '#/ckan/github/Benzobean1/ProceduralLensFlares'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: ProceduralLensFlares
+$kref: '#/ckan/spacedock/4912'
+tags:
+  - plugin
+x_via: Automated SpaceDock CKAN submission
