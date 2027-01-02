@@ -1,0 +1,10 @@
+identifier: Unthrottled
+$kref: '#/ckan/spacedock/5086'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+install:
+  - find: GameData/Unthrottled
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
