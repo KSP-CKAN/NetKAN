@@ -1,0 +1,12 @@
+identifier: KcalbelohSystemNS4languages
+$kref: '#/ckan/spacedock/4705'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: ContentKNS Beta
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
