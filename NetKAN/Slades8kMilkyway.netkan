@@ -1,0 +1,6 @@
+identifier: Slades8kMilkyway
+$kref: '#/ckan/spacedock/5102'
+install:
+  - find: DiRT
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
