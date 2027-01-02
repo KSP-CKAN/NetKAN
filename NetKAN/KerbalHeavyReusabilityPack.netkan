@@ -1,0 +1,6 @@
+identifier: KerbalHeavyReusabilityPack
+$kref: '#/ckan/spacedock/4920'
+install:
+  - file: KerbalHeavyReusabilityPack.ckan
+    install_to: GameData/KerbalHeavyReusabilityPack
+x_via: Automated SpaceDock CKAN submission
