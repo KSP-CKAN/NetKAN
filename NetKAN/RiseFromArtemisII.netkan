@@ -1,0 +1,29 @@
+{
+    "spec_version": "v1.34",
+    "identifier": "RiseFromArtemisII",
+    "name": "\"Rise\" the ZGI from Artemis II - Cabin Prop for FreeIva",
+    "abstract": "Peluche Rise (Artemis II Zero Gravity Indicator) como prop IVA grabbable de FreeIva, sin funcion. Se instala solo en cabinas.",
+    "author": "Angel-Matias",
+    "license": "MIT",
+    "release_status": "stable",
+    "ksp_version": "1.12",
+    "tags": [
+        "crew",
+        "graphics"
+    ],
+    "depends": [
+        { "name": "ModuleManager" },
+        { "name": "FreeIva" }
+    ],
+    "install": [
+        {
+            "find": "RiseFromArtemisII",
+            "install_to": "GameData"
+        }
+    ],
+    "$kref": "#/ckan/github/Angel-Matias/RiseFromArtemisII/asset_match/^RiseFromArtemisII-v?[0-9.]+\\.zip$",
+    "resources": {
+        "homepage": "https://github.com/Angel-Matias/RiseFromArtemisII",
+        "repository": "https://github.com/Angel-Matias/RiseFromArtemisII"
+    }
+}
