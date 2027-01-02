@@ -1,0 +1,14 @@
+identifier: ASOsystems
+$kref: '#/ckan/spacedock/4962'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+  - name: VertexMitchellNetravaliHeightMap
+install:
+  - find: ASO
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
