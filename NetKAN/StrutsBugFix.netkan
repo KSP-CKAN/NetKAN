@@ -1,0 +1,10 @@
+identifier: StrutsBugFix
+$kref: '#/ckan/spacedock/4982'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - config
+  - plugin
+install:
+  - find: StrutKeeper
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
