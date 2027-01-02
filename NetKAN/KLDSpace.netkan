@@ -1,0 +1,25 @@
+identifier: KLDSpace
+$kref: '#/ckan/spacedock/5049'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - crewed
+  - first-person
+  - graphics
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+  - name: Waterfall
+install:
+  - find: KLDSpace
+    install_to: GameData
+    filter_regexp: \.craft$
+  - file: Ships/VAB/Kiura 1.craft
+    install_to: Ships/VAB
+  - file: Ships/VAB/Kiura 5.craft
+    install_to: Ships/VAB
+  - file: Ships/VAB/Kiura Next - Kince.craft
+    install_to: Ships/VAB
+  - file: Ships/VAB/Kiura Next.craft
+    install_to: Ships/VAB
+x_via: Automated SpaceDock CKAN submission
