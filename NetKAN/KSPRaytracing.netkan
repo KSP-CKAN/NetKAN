@@ -1,0 +1,26 @@
+identifier: KSPRaytracing
+name: KSPRaytracing
+abstract: Hardware ray traced shadows, global illumination and reflections, and FSR upscaling (needs a DXR 1.1 GPU)
+author: qkuenlin
+$kref: '#/ckan/github/qkuenlin/KSPRaytracing'
+x_netkan_version_edit: ^v?(?<version>.+)$
+ksp_version: 1.12
+license: MIT
+resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232337-112x-kspraytracing-010-raytracing-for-ksp/
+  repository: https://github.com/qkuenlin/KSPRaytracing
+  bugtracker: https://github.com/qkuenlin/KSPRaytracing/issues
+  manual: https://github.com/qkuenlin/KSPRaytracing/blob/main/README.md
+  x_screenshot: https://github.com/qkuenlin/KSPRaytracing/blob/main/docs/banner.jpg?raw=true
+tags:
+  - plugin
+  - graphics
+depends:
+  - name: Deferred
+supports:
+  - name: Scatterer
+  - name: EnvironmentalVisualEnhancements
+  - name: ParallaxContinued
+install:
+  - find: KSPRaytracing
+    install_to: GameData
