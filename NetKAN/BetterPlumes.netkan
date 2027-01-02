@@ -1,0 +1,7 @@
+identifier: BetterPlumes
+$kref: '#/ckan/spacedock/5048'
+tags:
+  - config
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
