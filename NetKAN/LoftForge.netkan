@@ -1,0 +1,11 @@
+identifier: LoftForge
+$kref: '#/ckan/github/AAA-driver-Yang/LoftForge'
+---
+identifier: LoftForge
+$kref: '#/ckan/spacedock/5007'
+tags:
+  - parts
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
