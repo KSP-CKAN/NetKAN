@@ -1,0 +1,7 @@
+identifier: ZeusLaunchSystem
+$kref: '#/ckan/spacedock/4744'
+tags:
+  - parts
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
