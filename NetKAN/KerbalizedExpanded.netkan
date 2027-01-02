@@ -1,0 +1,13 @@
+identifier: KerbalizedExpanded
+$kref: '#/ckan/spacedock/4244'
+license:
+  - CC0
+  - CC-BY-4.0
+tags:
+  - flags
+  - agency
+install:
+  - find: Gamedata
+    install_to: GameData
+    as: Kerbalized Ex
+x_via: Automated SpaceDock CKAN submission
