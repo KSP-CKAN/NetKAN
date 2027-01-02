@@ -1,0 +1,8 @@
+identifier: OutofFocus
+$kref: '#/ckan/spacedock/4914'
+tags:
+  - plugin
+install:
+  - find: OutOfFocus
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
