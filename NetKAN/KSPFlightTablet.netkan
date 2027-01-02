@@ -1,0 +1,26 @@
+identifier: KSPFlightTablet
+name: KSP Flight Tablet
+abstract: >-
+  A second screen for your tablet: one page per flight stage (launch, orbit, map,
+  maneuver, rendezvous, docking, reentry, landing, controls) with live data and big
+  buttons, driven through kRPC and MechJeb. Windows only; runs KSPFlightTablet.exe.
+author: Vespertulo
+$kref: '#/ckan/github/Vespertulo/KSPFlightTablet/asset_match/KSPFlightTablet-[0-9.]+\.zip'
+$vref: '#/ckan/ksp-avc'
+license: MIT
+resources:
+  homepage: https://github.com/Vespertulo/KSPFlightTablet
+  repository: https://github.com/Vespertulo/KSPFlightTablet
+  bugtracker: https://github.com/Vespertulo/KSPFlightTablet/issues
+tags:
+  - app
+  - information
+  - control
+depends:
+  - name: kRPC
+    min_version: v0.8.0
+  - name: MechJeb2
+    min_version: 2.15.4.0
+install:
+  - find: KSPFlightTablet
+    install_to: GameData
