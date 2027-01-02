@@ -1,0 +1,17 @@
+identifier: Ashfall
+$kref: '#/ckan/github/Skarnyth/Ashfall'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: Ashfall
+$kref: '#/ckan/spacedock/4995'
+tags:
+  - config
+  - planet-pack
+depends:
+  - name: ModuleManager
+  - name: Kopernicus
+install:
+  - find: Ashfall
+    install_to: GameData
+    filter: .git
+x_via: Automated SpaceDock CKAN submission
