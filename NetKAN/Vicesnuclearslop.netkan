@@ -1,0 +1,12 @@
+identifier: Vicesnuclearslop
+$kref: '#/ckan/spacedock/5039'
+tags:
+  - graphics
+  - parts
+depends:
+  - name: ModuleManager
+  - name: Waterfall
+install:
+  - find: ViceNuclear
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
