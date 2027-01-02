@@ -1,0 +1,10 @@
+identifier: VesselPainter
+$kref: '#/ckan/spacedock/4972'
+$vref: '#/ckan/ksp-avc'
+tags:
+  - plugin
+install:
+  - find: VesselPainter
+    install_to: GameData
+    filter_regexp: \.pdb$
+x_via: Automated SpaceDock CKAN submission
