@@ -1,0 +1,10 @@
+identifier: SolEarthWeather
+$kref: '#/ckan/github/ljt98/SolEarthWeather'
+---
+identifier: SolEarthWeather
+$kref: '#/ckan/spacedock/5093'
+tags:
+  - config
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
