@@ -1,0 +1,10 @@
+identifier: ProbesTakeSamples
+$kref: '#/ckan/spacedock/5050'
+tags:
+  - config
+depends:
+  - name: ModuleManager
+install:
+  - find: ProbeSamples
+    install_to: GameData
+x_via: Automated SpaceDock CKAN submission
