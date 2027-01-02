@@ -1,0 +1,12 @@
+identifier: KSPRayTracer
+$kref: '#/ckan/github/matanegros446/KSP-Ray-Tracer'
+x_netkan_version_edit: ^v?(?<version>.+)$
+---
+identifier: KSPRayTracer
+$kref: '#/ckan/spacedock/5052'
+tags:
+  - config
+  - plugin
+depends:
+  - name: ModuleManager
+x_via: Automated SpaceDock CKAN submission
