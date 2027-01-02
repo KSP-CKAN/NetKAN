@@ -1,0 +1,11 @@
+identifier: LopsidedSeasons
+$kref: '#/ckan/spacedock/5092'
+$vref: '#/ckan/ksp-avc'
+release_status: testing
+tags:
+  - plugin
+  - physics
+depends:
+  - name: Harmony2
+  - name: Lopsided
+x_via: Automated SpaceDock CKAN submission
